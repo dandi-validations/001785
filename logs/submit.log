@@ -1,0 +1,1243 @@
+INFO:    Downloading oras image
+[INFO] Copying local file /home/runner/.cache/dandi-validations/images/dandi-validation_d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1.sif to /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/code/envs/dandi-validation/image 
+add(ok): code/envs/dandi-validation/image (file)
+add(ok): .datalad/config (file)
+save(ok): . (dataset)
+action summary:
+  add (ok: 2)
+  save (ok: 1)
+add(ok): code/envs/dandi-validation/image (file)
+add(ok): .datalad/config (file)
+save(ok): . (dataset)
+containers_add(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/code/envs/dandi-validation/image (file)
+action summary:
+  add (ok: 2)
+  containers_add (ok: 1)
+  save (ok: 1)
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+INFO:    Cleaning up image...
+2026-12-21T20:26:26+0000 [INFO    ] con-duct: python-dotenv not installed, skipping .env file loading
+2026-12-21T20:26:26+0000 [INFO    ] con-duct: duct 0.23.0 is executing "datalad containers-run --container-name dandi-validation --explicit --message pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3: dandi validate (streaming) of Dandiset 001785 (draft) --input ./code/run.sh --input ./code/run_steps.py --input ./code/pipeline-dandi+validate_desc-default_parameters.json --input ./sourcedata/assets.jsonld --output ./sourcedata/001785 --output ./derivatives bash './code/run.sh' '.' '001785' './code/pipeline-dandi+validate_desc-default_parameters.json' 'https://dandiarchive.s3.amazonaws.com/dandisets/001785/draft/dandiset.yaml?versionId=ZE.SwtBiEb.eGt4CF3I.sBXMSrd7A_by'"...
+2026-12-21T20:26:26+0000 [INFO    ] con-duct: Log files will be written to ./logs/duct_
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+=== dandi-validation image ===
+{
+  "validator_versions": {
+    "dandi": "0.82.0+28.gbec91fa4",
+    "dandischema": "0.14.0",
+    "nwbinspector": "0.7.2",
+    "pynwb": "4.2.0",
+    "hdmf": "6.3.0",
+    "bids-validator-deno": "3.1.1"
+  },
+  "tool_versions": {
+    "datalad": "1.8.0",
+    "datalad-container": "1.2.6",
+    "datalad-fuse": "0.7.0+14.ge480cd8",
+    "remfile": "0.1.15",
+    "con-duct": "0.23.0",
+    "bidsschematools": "1.2.7"
+  },
+  "git": "git version 2.56.0",
+  "git_annex": "10.20260717-g0c917920c80ab1e8cc3d8f5886537708949e1659"
+}
+=== Minting the DataLad dataset of Dandiset 001785 from its S3 manifest ===
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/EM/NIL-1-2.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/EM/NIL-1-10.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/EM/NIL-1-3.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/EM/NIL-1-11.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/EM/NIL-1-4.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/EM/NIL-1-5.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/EM/NIL-1-1.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/EM/NIL-1-8.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/EM/NIL-1-6.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/EM/NIL-1-7.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/EM/NIL-1-9.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/EM/NIL-3-2.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/EM/NIL-3-1.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/EM/NIL-3-3.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/EM/NIL-3-4.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/EM/NIL-3-5.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/EM/NIL-3-7.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/EM/NIL-3-8.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/EM/NIL-5-1.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/EM/NIL-5-2.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/EM/NIL-5-3.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/EM/NIL-5-10.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/EM/NIL-5-5.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/EM/NIL-3-6.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/EM/NIL-5-4.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/EM/NIL-5-6.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/EM/NIL-5-7.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/EM/NIL-5-8.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/EM/NIL-5-9.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/EM/NIR-2-11.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/EM/NIR-2-10.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/EM/NIR-2-12.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/EM/NIR-2-16.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/EM/NIR-2-2.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/EM/NIR-2-4.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/EM/NIR-2-5.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/EM/NIR-2-3.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/EM/NIR-2-6.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/EM/NIR-2-9.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/EM/NIR-3-10.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/EM/NIR-3-2.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/EM/NIR-2-1.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/EM/NIR-3-1.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/EM/NIR-3-4.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/EM/NIR-3-5.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/EM/NIR-3-7.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/EM/NIR-3-8.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/EM/NIR-4-2.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/EM/NIR-4-4.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/EM/NIR-4-6.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/EM/NIR-4-3.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/EM/NIR-4-7.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/EM/NIR-4-5.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/EM/NIR-4-8.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/EM/TL-1-2.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/EM/TL-1-3.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/EM/NIR-4-1.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/EM/TL-1-4.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/EM/TL-1-6.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/EM/TL-1-1.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/EM/TL-1-7.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/EM/TL-1-8.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/EM/TL-2-1.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/EM/TL-2-10.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/EM/TL-2-11.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/EM/TL-2-3.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/EM/TL-2-4.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/EM/TL-2-2.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/EM/TL-2-5.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/EM/TL-2-8.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/EM/TL-3-1.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/EM/TL-3-3.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/EM/TL-2-9.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/EM/TL-3-5.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/EM/TL-3-4.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/EM/TL-3-6.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/EM/TL-3-8.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/EM/TL-3-2.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/EM/TL-3-9.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/EM/TL-4-2.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/EM/TL-4-4.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/EM/TL-4-3.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/EM/TL-4-8.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/EM/TL-5-1.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/EM/TL-4-7.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/EM/TL-5-11.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/EM/TL-5-10.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/EM/TL-5-13.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/EM/TL-5-12.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/EM/TL-4-6.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/EM/TL-5-14.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/EM/TL-5-2.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/EM/TL-5-3.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/EM/TL-5-8.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/EM/TR-1-10.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/EM/TR-1-11.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/EM/TR-1-14.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/EM/TL-5-4.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/EM/TR-1-1.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/EM/TR-1-16.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/EM/TR-1-4.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/EM/TR-1-2.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/EM/TR-1-15.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/EM/TR-1-5.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/EM/TR-1-7.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/EM/TR-1-6.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/EM/TR-1-9.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/EM/TR-1-8.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/EM/TR-2-12.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/EM/TR-2-13.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/EM/TR-2-1.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/EM/TR-2-3.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/EM/TR-2-4.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/EM/TR-2-5.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/EM/TR-2-7.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/EM/TR-2-9.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/EM/TR-3-1.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/EM/TR-2-6.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/EM/TR-2-8.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/EM/TR-4-1.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/EM/TR-4-10.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/EM/TR-4-11.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/EM/TR-4-14.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/EM/TR-4-16.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/EM/TR-4-17.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/EM/TR-4-13.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/EM/TR-4-2.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/EM/TR-4-18.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/EM/TR-4-3.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/EM/TR-4-4.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/EM/TR-4-6.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/EM/TR-3-2.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/EM/TR-5-1.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/EM/TR-4-9.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/EM/TR-5-10.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/EM/TR-5-11.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/EM/TR-5-13.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/EM/TR-5-2.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/EM/TR-5-12.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/EM/TR-5-3.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/EM/TR-5-5.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/EM/TR-5-7.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/EM/TR-5-4.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/EM/TR-5-8.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/EM/TR-5-6.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/EM/TR-5-14.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/EM/TR-5-9.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/EM/TR-6-1.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/EM/TR-6-3.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/EM/TR-7-2.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/EM/TR-7-4.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/EM/TR-7-3.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/EM/TR-7-5.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/EM/TR-7-6.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/EM/TR-7-7.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/EM/TR-6-2.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/EM/TR-8-1.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/EM/TR-8-2.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/EM/TR-7-1.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/EM/TR-8-4.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/EM/TR-8-3.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/EM/TR-8-5.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/EM/TR-8-6.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/EM/TR-9-3.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/EM/TR-9-2.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/EM/TR-9-1.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/EM/TR-9-4.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_MCC_CB_mkD/D284-LW-1.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_MCC_CB_mkD/D284-LW-2.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_MCC_CB_mkD/D284-LW-3.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_MCC_CB_mkD/D284-LW-5.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_MCC_CB_mkD/D284-LW-4.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_MCC_CB_mkD/D284-LW-6.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/EM/TR-9-5.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_MCC_CB_mkD/D284-LW-7.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_MCC_CB_mkD/D284-RW-1.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_MCC_CB_mkD/D284-RW-2.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_MCC_CB_mkD/D284-RW-3.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_MCC_CB_mkD/D284-RW-4.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_MCC_CB_mkD/D284-RW-5.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_MCC_CB_mkD/D284-RW-6.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_MCC_CB_mkD/D284-RW-7.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_MCC_CB_mkD/D294-LW-1.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_MCC_CB_mkD/D294-LW-2.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_MCC_CB_mkD/D294-LW-3.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_MCC_CB_mkD/D294-LW-4.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_MCC_CB_mkD/D294-LW-5.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_MCC_CB_mkD/D294-LW-6.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_MCC_CB_mkD/D294-LW-7.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_MCC_CB_mkD/D294-RW-1.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_MCC_CB_mkD/D294-RW-2.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_MCC_CB_mkD/D294-RW-3.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_MCC_CB_mkD/D294-RW-4.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_MCC_CB_mkD/D294-RW-5.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_MCC_CB_mkD/D294-RW-6.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_MCC_CB_mkD/D304-LW-1.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_MCC_CB_mkD/D304-LW-2.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_MCC_CB_mkD/D294-RW-7.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_MCC_CB_mkD/D304-LW-3.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_MCC_CB_mkD/D304-LW-4.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_MCC_CB_mkD/D304-LW-5.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_MCC_CB_mkD/D304-LW-6.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_MCC_CB_mkD/D304-LW-7.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_MCC_CB_mkD/D304-RW-1.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_MCC_CB_mkD/D304-RW-2.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_MCC_CB_mkD/D304-RW-3.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_MCC_CB_mkD/D304-RW-4.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_MCC_CB_mkD/D304-RW-5.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_MCC_CB_mkD/D304-RW-6.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_MCC_CB_mkD/D304-RW-7.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_MCC_CB_mkD/D314-LW-1.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_MCC_CB_mkD/D314-LW-2.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_MCC_CB_mkD/D314-LW-3.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_MCC_CB_mkD/D314-LW-4.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_MCC_CB_mkD/D314-LW-5.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_MCC_CB_mkD/D314-LW-6.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_MCC_CB_mkD/D314-LW-7.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_MCC_CB_mkD/D314-RW-1.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_MCC_CB_mkD/D314-RW-2.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_MCC_CB_mkD/D314-RW-3.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_MCC_CB_mkD/D314-RW-4.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_MCC_CB_mkD/D314-RW-5.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_MCC_CB_mkD/D314-RW-6.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_MCC_CB_mkD/D314-RW-7.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_MCC_CB_mkNT/N603_LW_1.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_MCC_CB_mkNT/N603_LW_2.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_MCC_CB_mkNT/N603_LW_4.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_MCC_CB_mkNT/N603_LW_3.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_MCC_CB_mkNT/N603_LW_5.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_MCC_CB_mkNT/N603_LW_6.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_MCC_CB_mkNT/N603_LW_7.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_MCC_CB_mkNT/N603_RW_1.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_MCC_CB_mkNT/N603_RW_2.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_MCC_CB_mkNT/N603_RW_3.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_MCC_CB_mkNT/N603_RW_4.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_MCC_CB_mkNT/N603_RW_5.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_MCC_CB_mkNT/N603_RW_6.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_MCC_CB_mkNT/N603_RW_7.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_MCC_CB_mkNT/N613_LW_1.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_MCC_CB_mkNT/N613_LW_2.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_MCC_CB_mkNT/N613_LW_3.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_MCC_CB_mkNT/N613_LW_4.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_MCC_CB_mkNT/N613_LW_5.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_MCC_CB_mkNT/N613_LW_6.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_MCC_CB_mkNT/N613_LW_7.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_MCC_CB_mkNT/N613_RW_1.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_MCC_CB_mkNT/N613_RW_2.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_MCC_CB_mkNT/N613_RW_3.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_MCC_CB_mkNT/N613_RW_5.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_MCC_CB_mkNT/N613_RW_4.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_MCC_CB_mkNT/N613_RW_7.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_MCC_CB_mkNT/N613_RW_6.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_MCC_CB_mkNT/N623_LW_1.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_MCC_CB_mkNT/N623_LW_3.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_MCC_CB_mkNT/N623_LW_2.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_MCC_CB_mkNT/N623_LW_4.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_MCC_CB_mkNT/N623_LW_5.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_MCC_CB_mkNT/N623_LW_6.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_MCC_CB_mkNT/N623_LW_7.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_MCC_CB_mkNT/N623_RW_1.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_MCC_CB_mkNT/N623_RW_2.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_MCC_CB_mkNT/N623_RW_3.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_MCC_CB_mkNT/N623_RW_4.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_MCC_CB_mkNT/N623_RW_6.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_MCC_CB_mkNT/N623_RW_5.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_MCC_CB_mkNT/N623_RW_7.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_MCC_CB_mkNT/N633_LW_2.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_MCC_CB_mkNT/N633_LW_4.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_MCC_CB_mkNT/N633_LW_1.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_MCC_CB_mkNT/N633_LW_5.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_MCC_CB_mkNT/N633_LW_3.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_MCC_CB_mkNT/N633_LW_6.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_MCC_CB_mkNT/N633_LW_7.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_MCC_CB_mkNT/N633_RW_2.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_MCC_CB_mkNT/N633_RW_4.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_MCC_CB_mkNT/N633_RW_1.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_MCC_CB_mkNT/N633_RW_5.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_MCC_CB_mkNT/N633_RW_3.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_MCC_CB_mkNT/N633_RW_6.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_MCC_CB_mkNT/N633_RW_7.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_MCC_CB_mkNT/T423_LW_1.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_MCC_CB_mkNT/T423_LW_4.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_MCC_CB_mkNT/T423_LW_3.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_MCC_CB_mkNT/T423_LW_6.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_MCC_CB_mkNT/T423_LW_5.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_MCC_CB_mkNT/T423_LW_2.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_MCC_CB_mkNT/T423_LW_7.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_MCC_CB_mkNT/T423_RW_1.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_MCC_CB_mkNT/T423_RW_2.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_MCC_CB_mkNT/T423_RW_4.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_MCC_CB_mkNT/T423_RW_3.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_MCC_CB_mkNT/T423_RW_5.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_MCC_CB_mkNT/T423_RW_6.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_MCC_CB_mkNT/T423_RW_7.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_MCC_CB_mkNT/T433_LW_1.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_MCC_CB_mkNT/T433_LW_2.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_MCC_CB_mkNT/T433_LW_4.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_MCC_CB_mkNT/T433_LW_5.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_MCC_CB_mkNT/T433_LW_6.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_MCC_CB_mkNT/T433_LW_3.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_MCC_CB_mkNT/T433_LW_7.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_MCC_CB_mkNT/T433_RW_1.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_MCC_CB_mkNT/T433_RW_2.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_MCC_CB_mkNT/T433_RW_5.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_MCC_CB_mkNT/T433_RW_6.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_MCC_CB_mkNT/T433_RW_3.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_MCC_CB_mkNT/T433_RW_4.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_MCC_CB_mkNT/T433_RW_7.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_MCC_CB_mkNT/T443_LW_1.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_MCC_CB_mkNT/T443_LW_3.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_MCC_CB_mkNT/T443_LW_2.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_MCC_CB_mkNT/T443_LW_5.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_MCC_CB_mkNT/T443_LW_4.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_MCC_CB_mkNT/T443_LW_6.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_MCC_CB_mkNT/T443_LW_7.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_MCC_CB_mkNT/T443_RW_1.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_MCC_CB_mkNT/T443_RW_4.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_MCC_CB_mkNT/T443_RW_2.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_MCC_CB_mkNT/T443_RW_3.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_MCC_CB_mkNT/T443_RW_5.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_MCC_CB_mkNT/T443_RW_6.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_MCC_CB_mkNT/T443_RW_7.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_MCC_CB_mkNT/T453_LW_1.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_MCC_CB_mkNT/T453_LW_2.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_MCC_CB_mkNT/T453_LW_3.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_MCC_CB_mkNT/T453_LW_4.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_MCC_CB_mkNT/T453_LW_5.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_MCC_CB_mkNT/T453_LW_7.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_MCC_CB_mkNT/T453_RW_1.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_MCC_CB_mkNT/T453_LW_6.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_MCC_CB_mkNT/T453_RW_2.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_MCC_CB_mkNT/T453_RW_3.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_MCC_CB_mkNT/T453_RW_5.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_MCC_CB_mkNT/T453_RW_4.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_MCC_CB_mkNT/T453_RW_6.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_MCC_CB_mkNT/T453_RW_7.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_UF_FM_overlap_mkNT/N102 LW1.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_UF_FM_overlap_mkNT/N102 LW2.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_UF_FM_overlap_mkNT/N102 LW3.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_UF_FM_overlap_mkNT/N102 LW4.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_UF_FM_overlap_mkNT/N102 LW5.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_UF_FM_overlap_mkNT/N102 RW1.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_UF_FM_overlap_mkNT/N102 RW2.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_UF_FM_overlap_mkNT/N102 RW3.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_UF_FM_overlap_mkNT/N102 RW4.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_UF_FM_overlap_mkNT/N102 RW5.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_UF_FM_overlap_mkNT/N112 LW1B.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_UF_FM_overlap_mkNT/N112 LW2.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_UF_FM_overlap_mkNT/N112 LW3.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_UF_FM_overlap_mkNT/N112 LW4.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_UF_FM_overlap_mkNT/N112 LW5.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_UF_FM_overlap_mkNT/N112 RW1.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_UF_FM_overlap_mkNT/N112 RW2.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_UF_FM_overlap_mkNT/N112 RW3.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_UF_FM_overlap_mkNT/N112 RW4.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_UF_FM_overlap_mkNT/N112 RW5.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_UF_FM_overlap_mkNT/N122 LW1.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_UF_FM_overlap_mkNT/N122 LW2.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_UF_FM_overlap_mkNT/N122 LW4.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_UF_FM_overlap_mkNT/N122 LW3.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_UF_FM_overlap_mkNT/N122 LW5.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_UF_FM_overlap_mkNT/N122 RW1.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_UF_FM_overlap_mkNT/N122 RW2.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_UF_FM_overlap_mkNT/N122 RW3.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_UF_FM_overlap_mkNT/N122 RW4.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_UF_FM_overlap_mkNT/N122 RW5.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_UF_FM_overlap_mkNT/N122 RW6.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_UF_FM_overlap_mkNT/N92 LW1.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_UF_FM_overlap_mkNT/N92 LW2.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_UF_FM_overlap_mkNT/N92 LW3.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_UF_FM_overlap_mkNT/N92 LW4.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_UF_FM_overlap_mkNT/N92 LW5.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_UF_FM_overlap_mkNT/N92 RW1.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_UF_FM_overlap_mkNT/N92 RW2.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_UF_FM_overlap_mkNT/N92 RW3.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_UF_FM_overlap_mkNT/N92 RW4.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_UF_FM_overlap_mkNT/N92 RW5.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_UF_FM_overlap_mkNT/T102 LW1.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_UF_FM_overlap_mkNT/T102 LW2.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_UF_FM_overlap_mkNT/T102 LW3.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_UF_FM_overlap_mkNT/T102 LW4.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_UF_FM_overlap_mkNT/T102 LW5.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_UF_FM_overlap_mkNT/T102 RW1.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_UF_FM_overlap_mkNT/T102 RW2.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_UF_FM_overlap_mkNT/T102 RW3.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_UF_FM_overlap_mkNT/T102 RW4.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_UF_FM_overlap_mkNT/T102 RW5.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_UF_FM_overlap_mkNT/T114 LW1.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_UF_FM_overlap_mkNT/T114 LW2.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_UF_FM_overlap_mkNT/T114 LW3.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_UF_FM_overlap_mkNT/T114 LW4.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_UF_FM_overlap_mkNT/T114 LW5.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_UF_FM_overlap_mkNT/T114 RW1.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_UF_FM_overlap_mkNT/T114 RW2.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_UF_FM_overlap_mkNT/T114 RW3.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_UF_FM_overlap_mkNT/T114 RW4.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_UF_FM_overlap_mkNT/T114 RW5.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_UF_FM_overlap_mkNT/T122 LW1.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_UF_FM_overlap_mkNT/T122 LW2.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_UF_FM_overlap_mkNT/T122 LW3.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_UF_FM_overlap_mkNT/T122 LW4.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_UF_FM_overlap_mkNT/T122 LW5.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_UF_FM_overlap_mkNT/T122 RW1.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_UF_FM_overlap_mkNT/T122 RW2.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_UF_FM_overlap_mkNT/T122 RW3.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_UF_FM_overlap_mkNT/T122 RW4.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_UF_FM_overlap_mkNT/T122 RW5.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_UF_FM_overlap_mkNT/T92 LW1.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_UF_FM_overlap_mkNT/T92 LW2.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_UF_FM_overlap_mkNT/T92 LW3.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_UF_FM_overlap_mkNT/T92 LW4.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_UF_FM_overlap_mkNT/T92 LW5.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_UF_FM_overlap_mkNT/T92 RW1.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_UF_FM_overlap_mkNT/T92 RW2.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_UF_FM_overlap_mkNT/T92 RW3.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_UF_FM_overlap_mkNT/T92 RW4.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_UF_FM_overlap_mkNT/T92 RW5.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_dACC_CB_mkNT/N423-LW-1.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_dACC_CB_mkNT/N423-LW-2.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_dACC_CB_mkNT/N423-LW-3.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_dACC_CB_mkNT/N423-LW-4.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_dACC_CB_mkNT/N423-LW-5.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_dACC_CB_mkNT/N423-LW-6.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_dACC_CB_mkNT/N423-LW-7.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_dACC_CB_mkNT/N423-RW-1.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_dACC_CB_mkNT/N423-RW-2.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_dACC_CB_mkNT/N423-RW-3.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_dACC_CB_mkNT/N423-RW-4.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_dACC_CB_mkNT/N423-RW-5.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_dACC_CB_mkNT/N423-RW-6.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_dACC_CB_mkNT/N433-LW-1.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_dACC_CB_mkNT/N423-RW-7.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_dACC_CB_mkNT/N433-LW-2.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_dACC_CB_mkNT/N433-LW-3.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_dACC_CB_mkNT/N433-LW-5.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_dACC_CB_mkNT/N433-LW-4.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_dACC_CB_mkNT/N433-LW-7.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_dACC_CB_mkNT/N433-LW-6.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_dACC_CB_mkNT/N433-RW-1.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_dACC_CB_mkNT/N433-RW-3.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_dACC_CB_mkNT/N433-RW-2.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_dACC_CB_mkNT/N433-RW-4.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_dACC_CB_mkNT/N433-RW-6.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_dACC_CB_mkNT/N433-RW-5.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_dACC_CB_mkNT/N433-RW-7.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_dACC_CB_mkNT/N443-LW-1.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_dACC_CB_mkNT/N443-LW-2.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_dACC_CB_mkNT/N443-LW-4.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_dACC_CB_mkNT/N443-LW-3.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_dACC_CB_mkNT/N443-LW-7.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_dACC_CB_mkNT/N443-LW-6.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_dACC_CB_mkNT/N443-RW-1.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_dACC_CB_mkNT/N443-RW-2.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_dACC_CB_mkNT/N443-RW-3.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_dACC_CB_mkNT/N443-LW-5.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_dACC_CB_mkNT/N443-RW-4.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_dACC_CB_mkNT/N443-RW-6.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_dACC_CB_mkNT/N443-RW-7.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_dACC_CB_mkNT/N453-LW-1.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_dACC_CB_mkNT/N443-RW-5.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_dACC_CB_mkNT/N453-LW-2.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_dACC_CB_mkNT/N453-LW-3.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_dACC_CB_mkNT/N453-LW-4.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_dACC_CB_mkNT/N453-LW-5.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_dACC_CB_mkNT/N453-LW-6.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_dACC_CB_mkNT/N453-LW-7.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_dACC_CB_mkNT/N453-RW-1.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_dACC_CB_mkNT/N453-RW-2.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_dACC_CB_mkNT/N453-RW-3.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_dACC_CB_mkNT/N453-RW-4.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_dACC_CB_mkNT/N453-RW-5.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_dACC_CB_mkNT/N453-RW-6r.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_dACC_CB_mkNT/N453-RW-7.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_dACC_CB_mkNT/T354-LW-1.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_dACC_CB_mkNT/T354-LW-2.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_dACC_CB_mkNT/T354-LW-4.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_dACC_CB_mkNT/T354-LW-5.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_dACC_CB_mkNT/T354-LW-3.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_dACC_CB_mkNT/T354-LW-6.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_dACC_CB_mkNT/T354-LW-7.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_dACC_CB_mkNT/T354-RW-1.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_dACC_CB_mkNT/T354-RW-2.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_dACC_CB_mkNT/T354-RW-4.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_dACC_CB_mkNT/T354-RW-3.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_dACC_CB_mkNT/T354-RW-5.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_dACC_CB_mkNT/T354-RW-6.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_dACC_CB_mkNT/T354-RW-7.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_dACC_CB_mkNT/T364-LW-2.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_dACC_CB_mkNT/T364-LW-1.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_dACC_CB_mkNT/T364-LW-3.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_dACC_CB_mkNT/T364-LW-4.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_dACC_CB_mkNT/T364-LW-5.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_dACC_CB_mkNT/T364-LW-6.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_dACC_CB_mkNT/T364-LW-7.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_dACC_CB_mkNT/T364-RW-1.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_dACC_CB_mkNT/T364-RW-2.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_dACC_CB_mkNT/T364-RW-3.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_dACC_CB_mkNT/T364-RW-5.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_dACC_CB_mkNT/T364-RW-4.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_dACC_CB_mkNT/T364-RW-6.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_dACC_CB_mkNT/T364-RW-7.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_dACC_CB_mkNT/T374-LW-1.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_dACC_CB_mkNT/T374-LW-3.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_dACC_CB_mkNT/T374-LW-2.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_dACC_CB_mkNT/T374-LW-4.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_dACC_CB_mkNT/T374-LW-5.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_dACC_CB_mkNT/T374-RW-1.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_dACC_CB_mkNT/T374-LW-7.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_dACC_CB_mkNT/T374-LW-6.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_dACC_CB_mkNT/T374-RW-2.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_dACC_CB_mkNT/T374-RW-3.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_dACC_CB_mkNT/T374-RW-5.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_dACC_CB_mkNT/T374-RW-6.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_dACC_CB_mkNT/T374-RW-7.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_dACC_CB_mkNT/T384-LW-1.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_dACC_CB_mkNT/T384-LW-2.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_dACC_CB_mkNT/T374-RW-4.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_dACC_CB_mkNT/T384-LW-3.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_dACC_CB_mkNT/T384-LW-4.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_dACC_CB_mkNT/T384-LW-6.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_dACC_CB_mkNT/T384-LW-7.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_dACC_CB_mkNT/T384-RW-2.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_dACC_CB_mkNT/T384-RW-1.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_dACC_CB_mkNT/T384-LW-5.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_dACC_CB_mkNT/T384-RW-3.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_dACC_CB_mkNT/T384-RW-4.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_dACC_CB_mkNT/T384-RW-5.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_dACC_CB_mkNT/T384-RW-7.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/IF/IF_CC1_dACC_CB_mkNT/T384-RW-6.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/MRI/FA/T1_RPI_mkD_postDBS.nii.gz (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/MRI/FA/T1_RPI_mkN_postDBS.nii.gz (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/MRI/FA/T1_RPI_mkD_preDBS.nii.gz (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/MRI/FA/T1_RPI_mkN_preDBS.nii.gz (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/MRI/FA/data_FA_mkD_postDBS.nii.gz (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/MRI/FA/data_FA_mkD_preDBS.nii.gz (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/MRI/FA/T1_RPI_mkT_postDBS.nii.gz (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/MRI/FA/data_FA_mkN_postDBS.nii.gz (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/MRI/FA/T1_RPI_mkT_preDBS.nii.gz (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/MRI/FA/data_FA_mkN_preDBS.nii.gz (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/MRI/FA/data_FA_mkT_postDBS.nii.gz (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/MRI/FC/data_FC_mkB_post.nii.gz (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/MRI/FA/data_FA_mkT_preDBS.nii.gz (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/MRI/FC/data_FC_mkB_pre.nii.gz (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/MRI/FC/data_FC_mkD_postope.nii.gz (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/MRI/FC/data_FC_mkD_preope.nii.gz (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/MRI/FC/data_FC_mkH_pre.nii.gz (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/MRI/FC/data_FC_mkH_post.nii.gz (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/MRI/FC/data_FC_mkN_postDBS.nii.gz (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/MRI/FC/data_FC_mkN_preDBS.nii.gz (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/MRI/FC/data_FC_mkT_postDBS.nii.gz (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/MRI/FC/data_FC_mkT_preDBS.nii.gz (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/MRI/FC/data_FC_mkW_post.nii.gz (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/MRI/FC/data_FC_mkW_pre.nii.gz (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/dataset_description.json (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/README.md (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/EM/TL-5-15.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/EM/TL-6-11.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/EM/TL-6-13.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/EM/TL-5-16.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/EM/TL-6-2.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/EM/TL-6-1.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/EM/TL-6-4.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/EM/TL-6-3.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/EM/TL-6-5.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/EM/TL-6-6.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/EM/TL-6-9.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/EM/TR-1-8r.tif (file) [registered URL]
+fromkey(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3/sourcedata/001785/EM/TL-6-7.tif (file) [registered URL]
+action summary:
+  fromkey (ok: 568)
+Registered 568 of 568 files with their S3 URLs (none downloaded).
+=== Validating Dandiset 001785 (--missing-file-content=stream, -J 8) ===
+2026-12-21 20:26:34,311 [    INFO] Validating 568 files
+2026-12-21 20:26:34,558 [ WARNING] No BIDS reference root provided.
+2026-12-21 20:26:34,559 [    INFO] No schema path specified, defaulting to the bundled schema, `/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/bidsschematools/data/schema.json`.
+2026-12-21 20:26:34,675 [    INFO] SUCCESS: All files are BIDS valid and no BIDS-required files are missing.
+2026-12-21 20:26:34,675 [    INFO] No schema path specified, defaulting to the bundled schema, `/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/bidsschematools/data/schema.json`.
+2026-12-21 20:26:35,789 [    INFO] [1/568] README.md: OK
+2026-12-21 20:26:35,847 [    INFO] [2/568] dataset_description.json: 229 issues
+2026-12-21 20:26:35,912 [    INFO] [3/568] EM/NIL-3-3.tif: 1 issue
+2026-12-21 20:26:35,975 [    INFO] [4/568] EM/TR-2-6.tif: 1 issue
+2026-12-21 20:26:36,037 [    INFO] [5/568] EM/TR-4-16.tif: 1 issue
+2026-12-21 20:26:36,097 [    INFO] [6/568] EM/TR-7-2.tif: 1 issue
+2026-12-21 20:26:36,157 [    INFO] [7/568] EM/TR-8-4.tif: 1 issue
+2026-12-21 20:26:36,219 [    INFO] [8/568] EM/NIR-2-6.tif: 1 issue
+2026-12-21 20:26:36,278 [    INFO] [9/568] EM/TL-3-5.tif: 1 issue
+2026-12-21 20:26:36,341 [    INFO] [10/568] EM/TL-3-4.tif: 1 issue
+2026-12-21 20:26:36,404 [    INFO] [11/568] EM/TR-2-12.tif: 1 issue
+2026-12-21 20:26:36,468 [    INFO] [12/568] EM/TR-5-6.tif: 1 issue
+2026-12-21 20:26:36,534 [    INFO] [13/568] EM/NIR-2-9.tif: 1 issue
+2026-12-21 20:26:36,595 [    INFO] [14/568] EM/TR-5-5.tif: 1 issue
+2026-12-21 20:26:36,660 [    INFO] [15/568] EM/NIR-3-2.tif: 1 issue
+2026-12-21 20:26:36,724 [    INFO] [16/568] EM/NIL-5-9.tif: 1 issue
+2026-12-21 20:26:36,787 [    INFO] [17/568] EM/NIR-4-8.tif: 1 issue
+2026-12-21 20:26:36,849 [    INFO] [18/568] EM/TR-6-3.tif: 1 issue
+2026-12-21 20:26:36,914 [    INFO] [19/568] EM/TR-5-2.tif: 1 issue
+2026-12-21 20:26:36,974 [    INFO] [20/568] EM/NIL-1-2.tif: 1 issue
+2026-12-21 20:26:37,036 [    INFO] [21/568] EM/TR-4-3.tif: 1 issue
+2026-12-21 20:26:37,099 [    INFO] [22/568] EM/TL-4-3.tif: 1 issue
+2026-12-21 20:26:37,165 [    INFO] [23/568] EM/NIR-4-6.tif: 1 issue
+2026-12-21 20:26:37,227 [    INFO] [24/568] EM/NIR-4-1.tif: 1 issue
+2026-12-21 20:26:37,294 [    INFO] [25/568] EM/NIR-2-11.tif: 1 issue
+2026-12-21 20:26:37,357 [    INFO] [26/568] EM/TR-9-3.tif: 1 issue
+2026-12-21 20:26:37,418 [    INFO] [27/568] EM/NIR-2-5.tif: 1 issue
+2026-12-21 20:26:37,482 [    INFO] [28/568] EM/NIR-2-1.tif: 1 issue
+2026-12-21 20:26:37,544 [    INFO] [29/568] EM/TL-3-6.tif: 1 issue
+2026-12-21 20:26:37,604 [    INFO] [30/568] EM/NIL-1-7.tif: 1 issue
+2026-12-21 20:26:37,668 [    INFO] [31/568] EM/NIL-3-2.tif: 1 issue
+2026-12-21 20:26:37,732 [    INFO] [32/568] EM/NIR-2-12.tif: 1 issue
+2026-12-21 20:26:37,795 [    INFO] [33/568] EM/TR-8-5.tif: 1 issue
+2026-12-21 20:26:37,861 [    INFO] [34/568] EM/TL-5-10.tif: 1 issue
+2026-12-21 20:26:37,921 [    INFO] [35/568] EM/TR-4-11.tif: 1 issue
+2026-12-21 20:26:37,985 [    INFO] [36/568] EM/TR-5-10.tif: 1 issue
+2026-12-21 20:26:38,055 [    INFO] [37/568] EM/TR-3-2.tif: 1 issue
+2026-12-21 20:26:38,121 [    INFO] [38/568] EM/NIL-1-6.tif: 1 issue
+2026-12-21 20:26:38,188 [    INFO] [39/568] EM/TR-4-1.tif: 1 issue
+2026-12-21 20:26:38,256 [    INFO] [40/568] EM/TL-2-1.tif: 1 issue
+2026-12-21 20:26:38,323 [    INFO] [41/568] EM/TR-1-14.tif: 1 issue
+2026-12-21 20:26:38,389 [    INFO] [42/568] EM/NIL-5-3.tif: 1 issue
+2026-12-21 20:26:38,452 [    INFO] [43/568] EM/TL-5-3.tif: 1 issue
+2026-12-21 20:26:38,515 [    INFO] [44/568] EM/NIR-2-3.tif: 1 issue
+2026-12-21 20:26:38,579 [    INFO] [45/568] EM/TR-2-9.tif: 1 issue
+2026-12-21 20:26:38,644 [    INFO] [46/568] EM/NIL-5-10.tif: 1 issue
+2026-12-21 20:26:38,713 [    INFO] [47/568] EM/TR-5-1.tif: 1 issue
+2026-12-21 20:26:38,774 [    INFO] [48/568] EM/TL-5-14.tif: 1 issue
+2026-12-21 20:26:38,835 [    INFO] [49/568] EM/TR-7-1.tif: 1 issue
+2026-12-21 20:26:38,896 [    INFO] [50/568] EM/TR-1-1.tif: 1 issue
+2026-12-21 20:26:38,959 [    INFO] [51/568] EM/NIR-3-5.tif: 1 issue
+2026-12-21 20:26:39,022 [    INFO] [52/568] EM/TL-6-2.tif: 1 issue
+2026-12-21 20:26:39,085 [    INFO] [53/568] EM/TR-4-18.tif: 1 issue
+2026-12-21 20:26:39,150 [    INFO] [54/568] EM/TL-3-9.tif: 1 issue
+2026-12-21 20:26:39,214 [    INFO] [55/568] EM/TL-6-4.tif: 1 issue
+2026-12-21 20:26:39,275 [    INFO] [56/568] EM/TL-6-5.tif: 1 issue
+2026-12-21 20:26:39,340 [    INFO] [57/568] EM/TL-5-8.tif: 1 issue
+2026-12-21 20:26:39,402 [    INFO] [58/568] EM/TR-8-1.tif: 1 issue
+2026-12-21 20:26:39,466 [    INFO] [59/568] EM/TR-5-7.tif: 1 issue
+2026-12-21 20:26:39,528 [    INFO] [60/568] EM/NIL-1-11.tif: 1 issue
+2026-12-21 20:26:39,591 [    INFO] [61/568] EM/NIL-5-2.tif: 1 issue
+2026-12-21 20:26:39,653 [    INFO] [62/568] EM/TL-2-11.tif: 1 issue
+2026-12-21 20:26:39,717 [    INFO] [63/568] EM/TL-5-1.tif: 1 issue
+2026-12-21 20:26:39,778 [    INFO] [64/568] EM/NIR-3-10.tif: 1 issue
+2026-12-21 20:26:39,842 [    INFO] [65/568] EM/TR-7-5.tif: 1 issue
+2026-12-21 20:26:39,906 [    INFO] [66/568] EM/TR-4-14.tif: 1 issue
+2026-12-21 20:26:39,973 [    INFO] [67/568] EM/TR-1-8.tif: 1 issue
+2026-12-21 20:26:40,036 [    INFO] [68/568] EM/TL-3-2.tif: 1 issue
+2026-12-21 20:26:40,102 [    INFO] [69/568] EM/NIL-3-6.tif: 1 issue
+2026-12-21 20:26:40,164 [    INFO] [70/568] EM/TR-7-3.tif: 1 issue
+2026-12-21 20:26:40,227 [    INFO] [71/568] EM/TR-2-4.tif: 1 issue
+2026-12-21 20:26:40,289 [    INFO] [72/568] EM/TL-6-1.tif: 1 issue
+2026-12-21 20:26:40,351 [    INFO] [73/568] EM/NIL-3-4.tif: 1 issue
+2026-12-21 20:26:40,420 [    INFO] [74/568] EM/TL-5-16.tif: 1 issue
+2026-12-21 20:26:40,489 [    INFO] [75/568] EM/TR-4-2.tif: 1 issue
+2026-12-21 20:26:40,554 [    INFO] [76/568] EM/TL-2-4.tif: 1 issue
+2026-12-21 20:26:40,619 [    INFO] [77/568] EM/TR-1-2.tif: 1 issue
+2026-12-21 20:26:40,683 [    INFO] [78/568] EM/NIL-5-1.tif: 1 issue
+2026-12-21 20:26:40,747 [    INFO] [79/568] EM/TL-6-7.tif: 1 issue
+2026-12-21 20:26:40,811 [    INFO] [80/568] EM/NIR-3-8.tif: 1 issue
+2026-12-21 20:26:40,875 [    INFO] [81/568] EM/NIL-5-8.tif: 1 issue
+2026-12-21 20:26:40,940 [    INFO] [82/568] EM/TL-5-15.tif: 1 issue
+2026-12-21 20:26:41,003 [    INFO] [83/568] EM/TL-3-1.tif: 1 issue
+2026-12-21 20:26:41,065 [    INFO] [84/568] EM/NIR-4-5.tif: 1 issue
+2026-12-21 20:26:41,130 [    INFO] [85/568] EM/TR-5-12.tif: 1 issue
+2026-12-21 20:26:41,195 [    INFO] [86/568] EM/NIL-5-5.tif: 1 issue
+2026-12-21 20:26:41,257 [    INFO] [87/568] EM/TR-1-9.tif: 1 issue
+2026-12-21 20:26:41,320 [    INFO] [88/568] EM/TR-4-10.tif: 1 issue
+2026-12-21 20:26:41,383 [    INFO] [89/568] EM/NIL-1-4.tif: 1 issue
+2026-12-21 20:26:41,449 [    INFO] [90/568] EM/TL-5-13.tif: 1 issue
+2026-12-21 20:26:41,518 [    INFO] [91/568] EM/TR-8-3.tif: 1 issue
+2026-12-21 20:26:41,582 [    INFO] [92/568] EM/TL-4-2.tif: 1 issue
+2026-12-21 20:26:41,650 [    INFO] [93/568] EM/NIR-4-3.tif: 1 issue
+2026-12-21 20:26:41,713 [    INFO] [94/568] EM/TL-2-9.tif: 1 issue
+2026-12-21 20:26:41,777 [    INFO] [95/568] EM/TR-1-15.tif: 1 issue
+2026-12-21 20:26:41,840 [    INFO] [96/568] EM/TR-4-13.tif: 1 issue
+2026-12-21 20:26:41,906 [    INFO] [97/568] EM/NIR-3-1.tif: 1 issue
+2026-12-21 20:26:41,968 [    INFO] [98/568] EM/TR-2-5.tif: 1 issue
+2026-12-21 20:26:42,032 [    INFO] [99/568] EM/TR-4-6.tif: 1 issue
+2026-12-21 20:26:42,096 [    INFO] [100/568] EM/NIR-2-16.tif: 1 issue
+2026-12-21 20:26:42,160 [    INFO] [101/568] EM/TL-1-7.tif: 1 issue
+2026-12-21 20:26:42,223 [    INFO] [102/568] EM/TR-2-7.tif: 1 issue
+2026-12-21 20:26:42,285 [    INFO] [103/568] EM/TL-2-3.tif: 1 issue
+2026-12-21 20:26:42,350 [    INFO] [104/568] EM/TL-4-4.tif: 1 issue
+2026-12-21 20:26:42,413 [    INFO] [105/568] EM/TR-5-13.tif: 1 issue
+2026-12-21 20:26:42,477 [    INFO] [106/568] EM/TL-4-8.tif: 1 issue
+2026-12-21 20:26:42,541 [    INFO] [107/568] EM/NIL-3-5.tif: 1 issue
+2026-12-21 20:26:42,603 [    INFO] [108/568] EM/TR-9-5.tif: 1 issue
+2026-12-21 20:26:42,668 [    INFO] [109/568] EM/TR-1-16.tif: 1 issue
+2026-12-21 20:26:42,734 [    INFO] [110/568] EM/NIL-1-8.tif: 1 issue
+2026-12-21 20:26:42,798 [    INFO] [111/568] EM/TL-1-2.tif: 1 issue
+2026-12-21 20:26:42,859 [    INFO] [112/568] EM/NIR-2-2.tif: 1 issue
+2026-12-21 20:26:42,922 [    INFO] [113/568] EM/TR-4-17.tif: 1 issue
+2026-12-21 20:26:42,983 [    INFO] [114/568] EM/TR-6-2.tif: 1 issue
+2026-12-21 20:26:43,047 [    INFO] [115/568] EM/TR-5-11.tif: 1 issue
+2026-12-21 20:26:43,109 [    INFO] [116/568] EM/NIL-3-1.tif: 1 issue
+2026-12-21 20:26:43,173 [    INFO] [117/568] EM/TR-1-8r.tif: 1 issue
+2026-12-21 20:26:43,236 [    INFO] [118/568] EM/TR-6-1.tif: 1 issue
+2026-12-21 20:26:43,298 [    INFO] [119/568] EM/NIL-1-10.tif: 1 issue
+2026-12-21 20:26:43,361 [    INFO] [120/568] EM/TR-3-1.tif: 1 issue
+2026-12-21 20:26:43,423 [    INFO] [121/568] EM/NIL-1-5.tif: 1 issue
+2026-12-21 20:26:43,484 [    INFO] [122/568] EM/TR-5-4.tif: 1 issue
+2026-12-21 20:26:43,546 [    INFO] [123/568] EM/TR-1-5.tif: 1 issue
+2026-12-21 20:26:43,609 [    INFO] [124/568] EM/NIL-1-1.tif: 1 issue
+2026-12-21 20:26:43,673 [    INFO] [125/568] EM/TR-1-11.tif: 1 issue
+2026-12-21 20:26:43,735 [    INFO] [126/568] EM/TL-3-8.tif: 1 issue
+2026-12-21 20:26:43,795 [    INFO] [127/568] EM/TR-7-6.tif: 1 issue
+2026-12-21 20:26:43,859 [    INFO] [128/568] EM/TL-5-12.tif: 1 issue
+2026-12-21 20:26:43,922 [    INFO] [129/568] EM/TR-2-1.tif: 1 issue
+2026-12-21 20:26:43,986 [    INFO] [130/568] EM/TR-5-8.tif: 1 issue
+2026-12-21 20:26:44,050 [    INFO] [131/568] EM/TR-1-4.tif: 1 issue
+2026-12-21 20:26:44,113 [    INFO] [132/568] EM/NIL-3-7.tif: 1 issue
+2026-12-21 20:26:44,177 [    INFO] [133/568] EM/NIL-1-3.tif: 1 issue
+2026-12-21 20:26:44,243 [    INFO] [134/568] EM/TL-6-11.tif: 1 issue
+2026-12-21 20:26:44,305 [    INFO] [135/568] EM/NIL-1-9.tif: 1 issue
+2026-12-21 20:26:44,367 [    INFO] [136/568] EM/NIL-5-6.tif: 1 issue
+2026-12-21 20:26:44,429 [    INFO] [137/568] EM/TL-4-7.tif: 1 issue
+2026-12-21 20:26:44,492 [    INFO] [138/568] EM/TL-2-5.tif: 1 issue
+2026-12-21 20:26:44,557 [    INFO] [139/568] EM/NIR-4-4.tif: 1 issue
+2026-12-21 20:26:44,623 [    INFO] [140/568] EM/TL-1-8.tif: 1 issue
+2026-12-21 20:26:44,688 [    INFO] [141/568] EM/TR-1-10.tif: 1 issue
+2026-12-21 20:26:44,750 [    INFO] [142/568] EM/TR-2-13.tif: 1 issue
+2026-12-21 20:26:44,813 [    INFO] [143/568] EM/TL-5-2.tif: 1 issue
+2026-12-21 20:26:44,876 [    INFO] [144/568] EM/TR-4-4.tif: 1 issue
+2026-12-21 20:26:44,938 [    INFO] [145/568] EM/TR-4-9.tif: 1 issue
+2026-12-21 20:26:45,000 [    INFO] [146/568] EM/TR-7-4.tif: 1 issue
+2026-12-21 20:26:45,064 [    INFO] [147/568] EM/TR-8-6.tif: 1 issue
+2026-12-21 20:26:45,128 [    INFO] [148/568] EM/TL-5-11.tif: 1 issue
+2026-12-21 20:26:45,191 [    INFO] [149/568] EM/NIR-3-4.tif: 1 issue
+2026-12-21 20:26:45,254 [    INFO] [150/568] EM/NIR-3-7.tif: 1 issue
+2026-12-21 20:26:45,315 [    INFO] [151/568] EM/NIL-3-8.tif: 1 issue
+2026-12-21 20:26:45,376 [    INFO] [152/568] EM/TR-1-7.tif: 1 issue
+2026-12-21 20:26:45,441 [    INFO] [153/568] EM/TL-2-10.tif: 1 issue
+2026-12-21 20:26:45,505 [    INFO] [154/568] EM/NIL-5-4.tif: 1 issue
+2026-12-21 20:26:45,568 [    INFO] [155/568] EM/TL-1-1.tif: 1 issue
+2026-12-21 20:26:45,632 [    INFO] [156/568] EM/TL-4-6.tif: 1 issue
+2026-12-21 20:26:45,694 [    INFO] [157/568] EM/TR-9-4.tif: 1 issue
+2026-12-21 20:26:45,758 [    INFO] [158/568] EM/NIR-2-4.tif: 1 issue
+2026-12-21 20:26:45,820 [    INFO] [159/568] EM/TL-6-3.tif: 1 issue
+2026-12-21 20:26:45,883 [    INFO] [160/568] EM/TL-6-6.tif: 1 issue
+2026-12-21 20:26:45,948 [    INFO] [161/568] EM/TR-1-6.tif: 1 issue
+2026-12-21 20:26:46,010 [    INFO] [162/568] EM/TL-2-2.tif: 1 issue
+2026-12-21 20:26:46,072 [    INFO] [163/568] EM/NIR-4-2.tif: 1 issue
+2026-12-21 20:26:46,136 [    INFO] [164/568] EM/NIR-2-10.tif: 1 issue
+2026-12-21 20:26:46,203 [    INFO] [165/568] EM/TR-2-3.tif: 1 issue
+2026-12-21 20:26:46,267 [    INFO] [166/568] EM/TL-6-13.tif: 1 issue
+2026-12-21 20:26:46,333 [    INFO] [167/568] EM/TL-2-8.tif: 1 issue
+2026-12-21 20:26:46,395 [    INFO] [168/568] EM/NIR-4-7.tif: 1 issue
+2026-12-21 20:26:46,458 [    INFO] [169/568] EM/TR-7-7.tif: 1 issue
+2026-12-21 20:26:46,520 [    INFO] [170/568] EM/TR-8-2.tif: 1 issue
+2026-12-21 20:26:46,580 [    INFO] [171/568] EM/TR-5-9.tif: 1 issue
+2026-12-21 20:26:46,644 [    INFO] [172/568] EM/TR-5-3.tif: 1 issue
+2026-12-21 20:26:46,708 [    INFO] [173/568] EM/TL-5-4.tif: 1 issue
+2026-12-21 20:26:46,770 [    INFO] [174/568] EM/TL-3-3.tif: 1 issue
+2026-12-21 20:26:46,832 [    INFO] [175/568] EM/TR-9-1.tif: 1 issue
+2026-12-21 20:26:46,895 [    INFO] [176/568] EM/TL-1-3.tif: 1 issue
+2026-12-21 20:26:46,956 [    INFO] [177/568] EM/TL-1-6.tif: 1 issue
+2026-12-21 20:26:47,019 [    INFO] [178/568] EM/TR-9-2.tif: 1 issue
+2026-12-21 20:26:47,081 [    INFO] [179/568] EM/NIL-5-7.tif: 1 issue
+2026-12-21 20:26:47,145 [    INFO] [180/568] EM/TR-2-8.tif: 1 issue
+2026-12-21 20:26:47,209 [    INFO] [181/568] EM/TL-1-4.tif: 1 issue
+2026-12-21 20:26:47,272 [    INFO] [182/568] EM/TL-6-9.tif: 1 issue
+2026-12-21 20:26:47,336 [    INFO] [183/568] EM/TR-5-14.tif: 1 issue
+2026-12-21 20:26:47,401 [    INFO] [184/568] IF/IF_CC1_UF_FM_overlap_mkNT/N122 RW4.tif: OK
+2026-12-21 20:26:47,463 [    INFO] [185/568] IF/IF_CC1_UF_FM_overlap_mkNT/N122 RW5.tif: OK
+2026-12-21 20:26:47,530 [    INFO] [186/568] IF/IF_CC1_UF_FM_overlap_mkNT/N112 RW3.tif: OK
+2026-12-21 20:26:47,598 [    INFO] [187/568] IF/IF_CC1_UF_FM_overlap_mkNT/N122 RW2.tif: OK
+2026-12-21 20:26:47,661 [    INFO] [188/568] IF/IF_CC1_UF_FM_overlap_mkNT/N92 RW4.tif: OK
+2026-12-21 20:26:47,724 [    INFO] [189/568] IF/IF_CC1_UF_FM_overlap_mkNT/T92 RW4.tif: OK
+2026-12-21 20:26:47,790 [    INFO] [190/568] IF/IF_CC1_UF_FM_overlap_mkNT/N122 RW6.tif: OK
+2026-12-21 20:26:47,853 [    INFO] [191/568] IF/IF_CC1_UF_FM_overlap_mkNT/T102 LW4.tif: OK
+2026-12-21 20:26:47,917 [    INFO] [192/568] IF/IF_CC1_UF_FM_overlap_mkNT/T122 LW3.tif: OK
+2026-12-21 20:26:47,982 [    INFO] [193/568] IF/IF_CC1_UF_FM_overlap_mkNT/N92 RW5.tif: OK
+2026-12-21 20:26:48,049 [    INFO] [194/568] IF/IF_CC1_UF_FM_overlap_mkNT/N102 RW2.tif: OK
+2026-12-21 20:26:48,116 [    INFO] [195/568] IF/IF_CC1_UF_FM_overlap_mkNT/N92 LW3.tif: OK
+2026-12-21 20:26:48,180 [    INFO] [196/568] IF/IF_CC1_UF_FM_overlap_mkNT/N122 RW3.tif: OK
+2026-12-21 20:26:48,247 [    INFO] [197/568] IF/IF_CC1_UF_FM_overlap_mkNT/T92 RW2.tif: OK
+2026-12-21 20:26:48,311 [    INFO] [198/568] IF/IF_CC1_UF_FM_overlap_mkNT/T102 LW5.tif: OK
+2026-12-21 20:26:48,375 [    INFO] [199/568] IF/IF_CC1_UF_FM_overlap_mkNT/T114 LW5.tif: OK
+2026-12-21 20:26:48,438 [    INFO] [200/568] IF/IF_CC1_UF_FM_overlap_mkNT/N92 RW2.tif: OK
+2026-12-21 20:26:48,500 [    INFO] [201/568] IF/IF_CC1_UF_FM_overlap_mkNT/N102 RW3.tif: OK
+2026-12-21 20:26:48,563 [    INFO] [202/568] IF/IF_CC1_UF_FM_overlap_mkNT/N112 RW1.tif: OK
+2026-12-21 20:26:48,625 [    INFO] [203/568] IF/IF_CC1_UF_FM_overlap_mkNT/N122 LW4.tif: OK
+2026-12-21 20:26:48,689 [    INFO] [204/568] IF/IF_CC1_UF_FM_overlap_mkNT/T122 LW5.tif: OK
+2026-12-21 20:26:48,751 [    INFO] [205/568] IF/IF_CC1_UF_FM_overlap_mkNT/T102 RW5.tif: OK
+2026-12-21 20:26:48,815 [    INFO] [206/568] IF/IF_CC1_UF_FM_overlap_mkNT/N92 LW4.tif: OK
+2026-12-21 20:26:48,879 [    INFO] [207/568] IF/IF_CC1_UF_FM_overlap_mkNT/N92 LW5.tif: OK
+2026-12-21 20:26:48,944 [    INFO] [208/568] IF/IF_CC1_UF_FM_overlap_mkNT/N112 RW5.tif: OK
+2026-12-21 20:26:49,007 [    INFO] [209/568] IF/IF_CC1_UF_FM_overlap_mkNT/T102 RW2.tif: OK
+2026-12-21 20:26:49,071 [    INFO] [210/568] IF/IF_CC1_UF_FM_overlap_mkNT/N102 LW3.tif: OK
+2026-12-21 20:26:49,132 [    INFO] [211/568] IF/IF_CC1_UF_FM_overlap_mkNT/N112 LW3.tif: OK
+2026-12-21 20:26:49,193 [    INFO] [212/568] IF/IF_CC1_UF_FM_overlap_mkNT/N102 LW2.tif: OK
+2026-12-21 20:26:49,256 [    INFO] [213/568] IF/IF_CC1_UF_FM_overlap_mkNT/T92 LW4.tif: OK
+2026-12-21 20:26:49,318 [    INFO] [214/568] IF/IF_CC1_UF_FM_overlap_mkNT/T114 LW1.tif: OK
+2026-12-21 20:26:49,379 [    INFO] [215/568] IF/IF_CC1_UF_FM_overlap_mkNT/N102 LW5.tif: OK
+2026-12-21 20:26:49,439 [    INFO] [216/568] IF/IF_CC1_UF_FM_overlap_mkNT/N112 LW1B.tif: OK
+2026-12-21 20:26:49,501 [    INFO] [217/568] IF/IF_CC1_UF_FM_overlap_mkNT/T122 LW1.tif: OK
+2026-12-21 20:26:49,568 [    INFO] [218/568] IF/IF_CC1_UF_FM_overlap_mkNT/T102 RW4.tif: OK
+2026-12-21 20:26:49,632 [    INFO] [219/568] IF/IF_CC1_UF_FM_overlap_mkNT/T92 RW1.tif: OK
+2026-12-21 20:26:49,695 [    INFO] [220/568] IF/IF_CC1_UF_FM_overlap_mkNT/T92 LW5.tif: OK
+2026-12-21 20:26:49,756 [    INFO] [221/568] IF/IF_CC1_UF_FM_overlap_mkNT/T122 RW1.tif: OK
+2026-12-21 20:26:49,822 [    INFO] [222/568] IF/IF_CC1_UF_FM_overlap_mkNT/T92 LW1.tif: OK
+2026-12-21 20:26:49,884 [    INFO] [223/568] IF/IF_CC1_UF_FM_overlap_mkNT/T92 RW5.tif: OK
+2026-12-21 20:26:49,945 [    INFO] [224/568] IF/IF_CC1_UF_FM_overlap_mkNT/N112 RW2.tif: OK
+2026-12-21 20:26:50,006 [    INFO] [225/568] IF/IF_CC1_UF_FM_overlap_mkNT/T102 LW3.tif: OK
+2026-12-21 20:26:50,069 [    INFO] [226/568] IF/IF_CC1_UF_FM_overlap_mkNT/N92 RW3.tif: OK
+2026-12-21 20:26:50,132 [    INFO] [227/568] IF/IF_CC1_UF_FM_overlap_mkNT/T92 RW3.tif: OK
+2026-12-21 20:26:50,199 [    INFO] [228/568] IF/IF_CC1_UF_FM_overlap_mkNT/N102 RW5.tif: OK
+2026-12-21 20:26:50,265 [    INFO] [229/568] IF/IF_CC1_UF_FM_overlap_mkNT/N102 LW1.tif: OK
+2026-12-21 20:26:50,331 [    INFO] [230/568] IF/IF_CC1_UF_FM_overlap_mkNT/N102 RW1.tif: OK
+2026-12-21 20:26:50,395 [    INFO] [231/568] IF/IF_CC1_UF_FM_overlap_mkNT/T102 RW1.tif: OK
+2026-12-21 20:26:50,460 [    INFO] [232/568] IF/IF_CC1_UF_FM_overlap_mkNT/T114 LW3.tif: OK
+2026-12-21 20:26:50,524 [    INFO] [233/568] IF/IF_CC1_UF_FM_overlap_mkNT/N92 RW1.tif: OK
+2026-12-21 20:26:50,586 [    INFO] [234/568] IF/IF_CC1_UF_FM_overlap_mkNT/T122 RW3.tif: OK
+2026-12-21 20:26:50,650 [    INFO] [235/568] IF/IF_CC1_UF_FM_overlap_mkNT/T122 RW4.tif: OK
+2026-12-21 20:26:50,714 [    INFO] [236/568] IF/IF_CC1_UF_FM_overlap_mkNT/N122 LW1.tif: OK
+2026-12-21 20:26:50,777 [    INFO] [237/568] IF/IF_CC1_UF_FM_overlap_mkNT/T122 RW5.tif: OK
+2026-12-21 20:26:50,841 [    INFO] [238/568] IF/IF_CC1_UF_FM_overlap_mkNT/N122 RW1.tif: OK
+2026-12-21 20:26:50,904 [    INFO] [239/568] IF/IF_CC1_UF_FM_overlap_mkNT/N122 LW5.tif: OK
+2026-12-21 20:26:50,966 [    INFO] [240/568] IF/IF_CC1_UF_FM_overlap_mkNT/T122 LW4.tif: OK
+2026-12-21 20:26:51,030 [    INFO] [241/568] IF/IF_CC1_UF_FM_overlap_mkNT/N122 LW2.tif: OK
+2026-12-21 20:26:51,092 [    INFO] [242/568] IF/IF_CC1_UF_FM_overlap_mkNT/T122 RW2.tif: OK
+2026-12-21 20:26:51,160 [    INFO] [243/568] IF/IF_CC1_UF_FM_overlap_mkNT/T102 RW3.tif: OK
+2026-12-21 20:26:51,225 [    INFO] [244/568] IF/IF_CC1_UF_FM_overlap_mkNT/T92 LW2.tif: OK
+2026-12-21 20:26:51,287 [    INFO] [245/568] IF/IF_CC1_UF_FM_overlap_mkNT/N102 RW4.tif: OK
+2026-12-21 20:26:51,349 [    INFO] [246/568] IF/IF_CC1_UF_FM_overlap_mkNT/T102 LW1.tif: OK
+2026-12-21 20:26:51,411 [    INFO] [247/568] IF/IF_CC1_UF_FM_overlap_mkNT/N112 LW5.tif: OK
+2026-12-21 20:26:51,472 [    INFO] [248/568] IF/IF_CC1_UF_FM_overlap_mkNT/T122 LW2.tif: OK
+2026-12-21 20:26:51,535 [    INFO] [249/568] IF/IF_CC1_UF_FM_overlap_mkNT/T92 LW3.tif: OK
+2026-12-21 20:26:51,598 [    INFO] [250/568] IF/IF_CC1_UF_FM_overlap_mkNT/N122 LW3.tif: OK
+2026-12-21 20:26:51,661 [    INFO] [251/568] IF/IF_CC1_UF_FM_overlap_mkNT/T114 RW3.tif: OK
+2026-12-21 20:26:51,722 [    INFO] [252/568] IF/IF_CC1_UF_FM_overlap_mkNT/N112 LW4.tif: OK
+2026-12-21 20:26:51,784 [    INFO] [253/568] IF/IF_CC1_UF_FM_overlap_mkNT/T102 LW2.tif: OK
+2026-12-21 20:26:51,846 [    INFO] [254/568] IF/IF_CC1_UF_FM_overlap_mkNT/N102 LW4.tif: OK
+2026-12-21 20:26:51,909 [    INFO] [255/568] IF/IF_CC1_UF_FM_overlap_mkNT/N112 RW4.tif: OK
+2026-12-21 20:26:51,973 [    INFO] [256/568] IF/IF_CC1_UF_FM_overlap_mkNT/T114 RW4.tif: OK
+2026-12-21 20:26:52,036 [    INFO] [257/568] IF/IF_CC1_UF_FM_overlap_mkNT/T114 RW1.tif: OK
+2026-12-21 20:26:52,097 [    INFO] [258/568] IF/IF_CC1_UF_FM_overlap_mkNT/N92 LW2.tif: OK
+2026-12-21 20:26:52,162 [    INFO] [259/568] IF/IF_CC1_UF_FM_overlap_mkNT/T114 LW2.tif: OK
+2026-12-21 20:26:52,227 [    INFO] [260/568] IF/IF_CC1_UF_FM_overlap_mkNT/N112 LW2.tif: OK
+2026-12-21 20:26:52,290 [    INFO] [261/568] IF/IF_CC1_UF_FM_overlap_mkNT/T114 LW4.tif: OK
+2026-12-21 20:26:52,353 [    INFO] [262/568] IF/IF_CC1_UF_FM_overlap_mkNT/T114 RW5.tif: OK
+2026-12-21 20:26:52,417 [    INFO] [263/568] IF/IF_CC1_UF_FM_overlap_mkNT/T114 RW2.tif: OK
+2026-12-21 20:26:52,479 [    INFO] [264/568] IF/IF_CC1_UF_FM_overlap_mkNT/N92 LW1.tif: OK
+2026-12-21 20:26:52,542 [    INFO] [265/568] IF/IF_CC1_dACC_CB_mkNT/N433-LW-2.tif: OK
+2026-12-21 20:26:52,601 [    INFO] [266/568] IF/IF_CC1_dACC_CB_mkNT/N423-LW-1.tif: OK
+2026-12-21 20:26:52,667 [    INFO] [267/568] IF/IF_CC1_dACC_CB_mkNT/N423-LW-4.tif: OK
+2026-12-21 20:26:52,729 [    INFO] [268/568] IF/IF_CC1_dACC_CB_mkNT/T374-RW-6.tif: OK
+2026-12-21 20:26:52,791 [    INFO] [269/568] IF/IF_CC1_dACC_CB_mkNT/T364-LW-4.tif: OK
+2026-12-21 20:26:52,855 [    INFO] [270/568] IF/IF_CC1_dACC_CB_mkNT/N453-RW-5.tif: OK
+2026-12-21 20:26:52,917 [    INFO] [271/568] IF/IF_CC1_dACC_CB_mkNT/N453-RW-1.tif: OK
+2026-12-21 20:26:52,979 [    INFO] [272/568] IF/IF_CC1_dACC_CB_mkNT/N443-RW-6.tif: OK
+2026-12-21 20:26:53,041 [    INFO] [273/568] IF/IF_CC1_dACC_CB_mkNT/T384-RW-1.tif: OK
+2026-12-21 20:26:53,105 [    INFO] [274/568] IF/IF_CC1_dACC_CB_mkNT/T374-LW-6.tif: OK
+2026-12-21 20:26:53,164 [    INFO] [275/568] IF/IF_CC1_dACC_CB_mkNT/T354-RW-5.tif: OK
+2026-12-21 20:26:53,228 [    INFO] [276/568] IF/IF_CC1_dACC_CB_mkNT/N443-RW-2.tif: OK
+2026-12-21 20:26:53,289 [    INFO] [277/568] IF/IF_CC1_dACC_CB_mkNT/N453-LW-5.tif: OK
+2026-12-21 20:26:53,353 [    INFO] [278/568] IF/IF_CC1_dACC_CB_mkNT/N453-RW-7.tif: OK
+2026-12-21 20:26:53,415 [    INFO] [279/568] IF/IF_CC1_dACC_CB_mkNT/N443-RW-1.tif: OK
+2026-12-21 20:26:53,480 [    INFO] [280/568] IF/IF_CC1_dACC_CB_mkNT/T364-RW-3.tif: OK
+2026-12-21 20:26:53,542 [    INFO] [281/568] IF/IF_CC1_dACC_CB_mkNT/N433-RW-3.tif: OK
+2026-12-21 20:26:53,605 [    INFO] [282/568] IF/IF_CC1_dACC_CB_mkNT/N433-LW-6.tif: OK
+2026-12-21 20:26:53,672 [    INFO] [283/568] IF/IF_CC1_dACC_CB_mkNT/T354-LW-5.tif: OK
+2026-12-21 20:26:53,737 [    INFO] [284/568] IF/IF_CC1_dACC_CB_mkNT/N423-RW-3.tif: OK
+2026-12-21 20:26:53,803 [    INFO] [285/568] IF/IF_CC1_dACC_CB_mkNT/T354-RW-2.tif: OK
+2026-12-21 20:26:53,866 [    INFO] [286/568] IF/IF_CC1_dACC_CB_mkNT/N453-LW-1.tif: OK
+2026-12-21 20:26:53,928 [    INFO] [287/568] IF/IF_CC1_dACC_CB_mkNT/N453-RW-3.tif: OK
+2026-12-21 20:26:53,992 [    INFO] [288/568] IF/IF_CC1_dACC_CB_mkNT/N423-RW-2.tif: OK
+2026-12-21 20:26:54,055 [    INFO] [289/568] IF/IF_CC1_dACC_CB_mkNT/T374-RW-1.tif: OK
+2026-12-21 20:26:54,119 [    INFO] [290/568] IF/IF_CC1_dACC_CB_mkNT/T364-LW-1.tif: OK
+2026-12-21 20:26:54,183 [    INFO] [291/568] IF/IF_CC1_dACC_CB_mkNT/T374-LW-3.tif: OK
+2026-12-21 20:26:54,244 [    INFO] [292/568] IF/IF_CC1_dACC_CB_mkNT/T354-RW-4.tif: OK
+2026-12-21 20:26:54,308 [    INFO] [293/568] IF/IF_CC1_dACC_CB_mkNT/N433-LW-7.tif: OK
+2026-12-21 20:26:54,374 [    INFO] [294/568] IF/IF_CC1_dACC_CB_mkNT/N443-RW-4.tif: OK
+2026-12-21 20:26:54,440 [    INFO] [295/568] IF/IF_CC1_dACC_CB_mkNT/N423-LW-5.tif: OK
+2026-12-21 20:26:54,504 [    INFO] [296/568] IF/IF_CC1_dACC_CB_mkNT/N423-RW-7.tif: OK
+2026-12-21 20:26:54,566 [    INFO] [297/568] IF/IF_CC1_dACC_CB_mkNT/N423-RW-4.tif: OK
+2026-12-21 20:26:54,629 [    INFO] [298/568] IF/IF_CC1_dACC_CB_mkNT/T354-LW-7.tif: OK
+2026-12-21 20:26:54,692 [    INFO] [299/568] IF/IF_CC1_dACC_CB_mkNT/N443-RW-5.tif: OK
+2026-12-21 20:26:54,755 [    INFO] [300/568] IF/IF_CC1_dACC_CB_mkNT/N443-LW-2.tif: OK
+2026-12-21 20:26:54,818 [    INFO] [301/568] IF/IF_CC1_dACC_CB_mkNT/N433-LW-5.tif: OK
+2026-12-21 20:26:54,882 [    INFO] [302/568] IF/IF_CC1_dACC_CB_mkNT/T374-LW-5.tif: OK
+2026-12-21 20:26:54,947 [    INFO] [303/568] IF/IF_CC1_dACC_CB_mkNT/N423-RW-1.tif: OK
+2026-12-21 20:26:55,010 [    INFO] [304/568] IF/IF_CC1_dACC_CB_mkNT/N453-LW-3.tif: OK
+2026-12-21 20:26:55,072 [    INFO] [305/568] IF/IF_CC1_dACC_CB_mkNT/T384-LW-5.tif: OK
+2026-12-21 20:26:55,136 [    INFO] [306/568] IF/IF_CC1_dACC_CB_mkNT/N443-LW-3.tif: OK
+2026-12-21 20:26:55,198 [    INFO] [307/568] IF/IF_CC1_dACC_CB_mkNT/N453-LW-6.tif: OK
+2026-12-21 20:26:55,262 [    INFO] [308/568] IF/IF_CC1_dACC_CB_mkNT/N453-LW-4.tif: OK
+2026-12-21 20:26:55,325 [    INFO] [309/568] IF/IF_CC1_dACC_CB_mkNT/T354-LW-4.tif: OK
+2026-12-21 20:26:55,388 [    INFO] [310/568] IF/IF_CC1_dACC_CB_mkNT/T354-RW-3.tif: OK
+2026-12-21 20:26:55,451 [    INFO] [311/568] IF/IF_CC1_dACC_CB_mkNT/N453-RW-4.tif: OK
+2026-12-21 20:26:55,512 [    INFO] [312/568] IF/IF_CC1_dACC_CB_mkNT/N433-RW-6.tif: OK
+2026-12-21 20:26:55,574 [    INFO] [313/568] IF/IF_CC1_dACC_CB_mkNT/T364-LW-5.tif: OK
+2026-12-21 20:26:55,634 [    INFO] [314/568] IF/IF_CC1_dACC_CB_mkNT/T374-RW-7.tif: OK
+2026-12-21 20:26:55,697 [    INFO] [315/568] IF/IF_CC1_dACC_CB_mkNT/T354-RW-6.tif: OK
+2026-12-21 20:26:55,758 [    INFO] [316/568] IF/IF_CC1_dACC_CB_mkNT/T354-LW-6.tif: OK
+2026-12-21 20:26:55,820 [    INFO] [317/568] IF/IF_CC1_dACC_CB_mkNT/N433-RW-4.tif: OK
+2026-12-21 20:26:55,883 [    INFO] [318/568] IF/IF_CC1_dACC_CB_mkNT/T364-LW-7.tif: OK
+2026-12-21 20:26:55,945 [    INFO] [319/568] IF/IF_CC1_dACC_CB_mkNT/T364-LW-3.tif: OK
+2026-12-21 20:26:56,007 [    INFO] [320/568] IF/IF_CC1_dACC_CB_mkNT/T384-RW-7.tif: OK
+2026-12-21 20:26:56,071 [    INFO] [321/568] IF/IF_CC1_dACC_CB_mkNT/T374-RW-5.tif: OK
+2026-12-21 20:26:56,135 [    INFO] [322/568] IF/IF_CC1_dACC_CB_mkNT/N453-LW-2.tif: OK
+2026-12-21 20:26:56,199 [    INFO] [323/568] IF/IF_CC1_dACC_CB_mkNT/N453-LW-7.tif: OK
+2026-12-21 20:26:56,261 [    INFO] [324/568] IF/IF_CC1_dACC_CB_mkNT/T364-RW-6.tif: OK
+2026-12-21 20:26:56,324 [    INFO] [325/568] IF/IF_CC1_dACC_CB_mkNT/N433-LW-3.tif: OK
+2026-12-21 20:26:56,387 [    INFO] [326/568] IF/IF_CC1_dACC_CB_mkNT/T384-LW-7.tif: OK
+2026-12-21 20:26:56,448 [    INFO] [327/568] IF/IF_CC1_dACC_CB_mkNT/N443-RW-3.tif: OK
+2026-12-21 20:26:56,510 [    INFO] [328/568] IF/IF_CC1_dACC_CB_mkNT/T384-LW-6.tif: OK
+2026-12-21 20:26:56,573 [    INFO] [329/568] IF/IF_CC1_dACC_CB_mkNT/N423-LW-3.tif: OK
+2026-12-21 20:26:56,635 [    INFO] [330/568] IF/IF_CC1_dACC_CB_mkNT/T374-LW-2.tif: OK
+2026-12-21 20:26:56,715 [    INFO] [331/568] IF/IF_CC1_dACC_CB_mkNT/T354-LW-3.tif: OK
+2026-12-21 20:26:56,778 [    INFO] [332/568] IF/IF_CC1_dACC_CB_mkNT/N423-RW-5.tif: OK
+2026-12-21 20:26:56,861 [    INFO] [333/568] IF/IF_CC1_dACC_CB_mkNT/N423-LW-7.tif: OK
+2026-12-21 20:26:56,929 [    INFO] [334/568] IF/IF_CC1_dACC_CB_mkNT/T384-RW-5.tif: OK
+2026-12-21 20:26:56,992 [    INFO] [335/568] IF/IF_CC1_dACC_CB_mkNT/T364-RW-4.tif: OK
+2026-12-21 20:26:57,057 [    INFO] [336/568] IF/IF_CC1_dACC_CB_mkNT/T364-LW-2.tif: OK
+2026-12-21 20:26:57,121 [    INFO] [337/568] IF/IF_CC1_dACC_CB_mkNT/T384-RW-2.tif: OK
+2026-12-21 20:26:57,186 [    INFO] [338/568] IF/IF_CC1_dACC_CB_mkNT/T364-RW-2.tif: OK
+2026-12-21 20:26:57,249 [    INFO] [339/568] IF/IF_CC1_dACC_CB_mkNT/T354-RW-7.tif: OK
+2026-12-21 20:26:57,314 [    INFO] [340/568] IF/IF_CC1_dACC_CB_mkNT/T384-LW-1.tif: OK
+2026-12-21 20:26:57,378 [    INFO] [341/568] IF/IF_CC1_dACC_CB_mkNT/N453-RW-2.tif: OK
+2026-12-21 20:26:57,441 [    INFO] [342/568] IF/IF_CC1_dACC_CB_mkNT/T374-RW-2.tif: OK
+2026-12-21 20:26:57,507 [    INFO] [343/568] IF/IF_CC1_dACC_CB_mkNT/T374-RW-3.tif: OK
+2026-12-21 20:26:57,571 [    INFO] [344/568] IF/IF_CC1_dACC_CB_mkNT/T384-LW-3.tif: OK
+2026-12-21 20:26:57,631 [    INFO] [345/568] IF/IF_CC1_dACC_CB_mkNT/T384-RW-3.tif: OK
+2026-12-21 20:26:57,694 [    INFO] [346/568] IF/IF_CC1_dACC_CB_mkNT/N433-RW-7.tif: OK
+2026-12-21 20:26:57,756 [    INFO] [347/568] IF/IF_CC1_dACC_CB_mkNT/T354-RW-1.tif: OK
+2026-12-21 20:26:57,816 [    INFO] [348/568] IF/IF_CC1_dACC_CB_mkNT/T354-LW-2.tif: OK
+2026-12-21 20:26:57,878 [    INFO] [349/568] IF/IF_CC1_dACC_CB_mkNT/N443-LW-7.tif: OK
+2026-12-21 20:26:57,942 [    INFO] [350/568] IF/IF_CC1_dACC_CB_mkNT/T364-LW-6.tif: OK
+2026-12-21 20:26:58,007 [    INFO] [351/568] IF/IF_CC1_dACC_CB_mkNT/T374-LW-4.tif: OK
+2026-12-21 20:26:58,070 [    INFO] [352/568] IF/IF_CC1_dACC_CB_mkNT/T384-LW-4.tif: OK
+2026-12-21 20:26:58,133 [    INFO] [353/568] IF/IF_CC1_dACC_CB_mkNT/N423-RW-6.tif: OK
+2026-12-21 20:26:58,196 [    INFO] [354/568] IF/IF_CC1_dACC_CB_mkNT/T374-LW-1.tif: OK
+2026-12-21 20:26:58,259 [    INFO] [355/568] IF/IF_CC1_dACC_CB_mkNT/T364-RW-7.tif: OK
+2026-12-21 20:26:58,322 [    INFO] [356/568] IF/IF_CC1_dACC_CB_mkNT/T384-LW-2.tif: OK
+2026-12-21 20:26:58,386 [    INFO] [357/568] IF/IF_CC1_dACC_CB_mkNT/N443-LW-6.tif: OK
+2026-12-21 20:26:58,450 [    INFO] [358/568] IF/IF_CC1_dACC_CB_mkNT/T364-RW-1.tif: OK
+2026-12-21 20:26:58,511 [    INFO] [359/568] IF/IF_CC1_dACC_CB_mkNT/T364-RW-5.tif: OK
+2026-12-21 20:26:58,572 [    INFO] [360/568] IF/IF_CC1_dACC_CB_mkNT/N443-RW-7.tif: OK
+2026-12-21 20:26:58,636 [    INFO] [361/568] IF/IF_CC1_dACC_CB_mkNT/N443-LW-1.tif: OK
+2026-12-21 20:26:58,713 [    INFO] [362/568] IF/IF_CC1_dACC_CB_mkNT/T354-LW-1.tif: OK
+2026-12-21 20:26:58,782 [    INFO] [363/568] IF/IF_CC1_dACC_CB_mkNT/N433-RW-2.tif: OK
+2026-12-21 20:26:58,865 [    INFO] [364/568] IF/IF_CC1_dACC_CB_mkNT/T384-RW-4.tif: OK
+2026-12-21 20:26:58,929 [    INFO] [365/568] IF/IF_CC1_dACC_CB_mkNT/T374-RW-4.tif: OK
+2026-12-21 20:26:58,994 [    INFO] [366/568] IF/IF_CC1_dACC_CB_mkNT/N433-LW-4.tif: OK
+2026-12-21 20:26:59,057 [    INFO] [367/568] IF/IF_CC1_dACC_CB_mkNT/N433-RW-5.tif: OK
+2026-12-21 20:26:59,123 [    INFO] [368/568] IF/IF_CC1_dACC_CB_mkNT/N453-RW-6r.tif: OK
+2026-12-21 20:26:59,187 [    INFO] [369/568] IF/IF_CC1_dACC_CB_mkNT/T374-LW-7.tif: OK
+2026-12-21 20:26:59,248 [    INFO] [370/568] IF/IF_CC1_dACC_CB_mkNT/T384-RW-6.tif: OK
+2026-12-21 20:26:59,312 [    INFO] [371/568] IF/IF_CC1_dACC_CB_mkNT/N423-LW-6.tif: OK
+2026-12-21 20:26:59,375 [    INFO] [372/568] IF/IF_CC1_dACC_CB_mkNT/N443-LW-4.tif: OK
+2026-12-21 20:26:59,436 [    INFO] [373/568] IF/IF_CC1_dACC_CB_mkNT/N423-LW-2.tif: OK
+2026-12-21 20:26:59,497 [    INFO] [374/568] IF/IF_CC1_dACC_CB_mkNT/N443-LW-5.tif: OK
+2026-12-21 20:26:59,560 [    INFO] [375/568] IF/IF_CC1_dACC_CB_mkNT/N433-RW-1.tif: OK
+2026-12-21 20:26:59,623 [    INFO] [376/568] IF/IF_CC1_dACC_CB_mkNT/N433-LW-1.tif: OK
+2026-12-21 20:26:59,684 [    INFO] [377/568] IF/IF_CC1_MCC_CB_mkNT/N623_LW_6.tif: OK
+2026-12-21 20:26:59,747 [    INFO] [378/568] IF/IF_CC1_MCC_CB_mkNT/N603_RW_1.tif: OK
+2026-12-21 20:26:59,809 [    INFO] [379/568] IF/IF_CC1_MCC_CB_mkNT/T453_LW_3.tif: OK
+2026-12-21 20:26:59,873 [    INFO] [380/568] IF/IF_CC1_MCC_CB_mkNT/N633_RW_2.tif: OK
+2026-12-21 20:26:59,934 [    INFO] [381/568] IF/IF_CC1_MCC_CB_mkNT/N613_LW_7.tif: OK
+2026-12-21 20:26:59,997 [    INFO] [382/568] IF/IF_CC1_MCC_CB_mkNT/T443_RW_1.tif: OK
+2026-12-21 20:27:00,057 [    INFO] [383/568] IF/IF_CC1_MCC_CB_mkNT/T453_RW_6.tif: OK
+2026-12-21 20:27:00,119 [    INFO] [384/568] IF/IF_CC1_MCC_CB_mkNT/N623_LW_1.tif: OK
+2026-12-21 20:27:00,184 [    INFO] [385/568] IF/IF_CC1_MCC_CB_mkNT/T433_RW_2.tif: OK
+2026-12-21 20:27:00,249 [    INFO] [386/568] IF/IF_CC1_MCC_CB_mkNT/T433_RW_7.tif: OK
+2026-12-21 20:27:00,313 [    INFO] [387/568] IF/IF_CC1_MCC_CB_mkNT/T423_LW_5.tif: OK
+2026-12-21 20:27:00,375 [    INFO] [388/568] IF/IF_CC1_MCC_CB_mkNT/N633_RW_7.tif: OK
+2026-12-21 20:27:00,436 [    INFO] [389/568] IF/IF_CC1_MCC_CB_mkNT/T433_RW_3.tif: OK
+2026-12-21 20:27:00,498 [    INFO] [390/568] IF/IF_CC1_MCC_CB_mkNT/T433_LW_1.tif: OK
+2026-12-21 20:27:00,562 [    INFO] [391/568] IF/IF_CC1_MCC_CB_mkNT/N603_RW_6.tif: OK
+2026-12-21 20:27:00,630 [    INFO] [392/568] IF/IF_CC1_MCC_CB_mkNT/T453_RW_1.tif: OK
+2026-12-21 20:27:00,696 [    INFO] [393/568] IF/IF_CC1_MCC_CB_mkNT/N613_RW_5.tif: OK
+2026-12-21 20:27:00,761 [    INFO] [394/568] IF/IF_CC1_MCC_CB_mkNT/T423_RW_3.tif: OK
+2026-12-21 20:27:00,841 [    INFO] [395/568] IF/IF_CC1_MCC_CB_mkNT/N603_RW_4.tif: OK
+2026-12-21 20:27:00,917 [    INFO] [396/568] IF/IF_CC1_MCC_CB_mkNT/N623_RW_3.tif: OK
+2026-12-21 20:27:00,988 [    INFO] [397/568] IF/IF_CC1_MCC_CB_mkNT/T433_LW_6.tif: OK
+2026-12-21 20:27:01,054 [    INFO] [398/568] IF/IF_CC1_MCC_CB_mkNT/T443_LW_7.tif: OK
+2026-12-21 20:27:01,119 [    INFO] [399/568] IF/IF_CC1_MCC_CB_mkNT/T423_RW_2.tif: OK
+2026-12-21 20:27:01,183 [    INFO] [400/568] IF/IF_CC1_MCC_CB_mkNT/T423_LW_3.tif: OK
+2026-12-21 20:27:01,248 [    INFO] [401/568] IF/IF_CC1_MCC_CB_mkNT/T433_LW_3.tif: OK
+2026-12-21 20:27:01,313 [    INFO] [402/568] IF/IF_CC1_MCC_CB_mkNT/T423_LW_4.tif: OK
+2026-12-21 20:27:01,378 [    INFO] [403/568] IF/IF_CC1_MCC_CB_mkNT/T423_RW_7.tif: OK
+2026-12-21 20:27:01,440 [    INFO] [404/568] IF/IF_CC1_MCC_CB_mkNT/N613_LW_6.tif: OK
+2026-12-21 20:27:01,504 [    INFO] [405/568] IF/IF_CC1_MCC_CB_mkNT/T453_LW_7.tif: OK
+2026-12-21 20:27:01,568 [    INFO] [406/568] IF/IF_CC1_MCC_CB_mkNT/N613_RW_3.tif: OK
+2026-12-21 20:27:01,631 [    INFO] [407/568] IF/IF_CC1_MCC_CB_mkNT/T443_LW_3.tif: OK
+2026-12-21 20:27:01,694 [    INFO] [408/568] IF/IF_CC1_MCC_CB_mkNT/N603_RW_5.tif: OK
+2026-12-21 20:27:01,756 [    INFO] [409/568] IF/IF_CC1_MCC_CB_mkNT/N623_LW_7.tif: OK
+2026-12-21 20:27:01,820 [    INFO] [410/568] IF/IF_CC1_MCC_CB_mkNT/N613_LW_1.tif: OK
+2026-12-21 20:27:01,880 [    INFO] [411/568] IF/IF_CC1_MCC_CB_mkNT/N633_LW_4.tif: OK
+2026-12-21 20:27:01,943 [    INFO] [412/568] IF/IF_CC1_MCC_CB_mkNT/N613_LW_5.tif: OK
+2026-12-21 20:27:02,004 [    INFO] [413/568] IF/IF_CC1_MCC_CB_mkNT/T423_LW_1.tif: OK
+2026-12-21 20:27:02,066 [    INFO] [414/568] IF/IF_CC1_MCC_CB_mkNT/N633_RW_4.tif: OK
+2026-12-21 20:27:02,127 [    INFO] [415/568] IF/IF_CC1_MCC_CB_mkNT/N603_RW_3.tif: OK
+2026-12-21 20:27:02,191 [    INFO] [416/568] IF/IF_CC1_MCC_CB_mkNT/N603_LW_5.tif: OK
+2026-12-21 20:27:02,254 [    INFO] [417/568] IF/IF_CC1_MCC_CB_mkNT/T433_RW_4.tif: OK
+2026-12-21 20:27:02,324 [    INFO] [418/568] IF/IF_CC1_MCC_CB_mkNT/T443_RW_4.tif: OK
+2026-12-21 20:27:02,390 [    INFO] [419/568] IF/IF_CC1_MCC_CB_mkNT/T433_RW_6.tif: OK
+2026-12-21 20:27:02,458 [    INFO] [420/568] IF/IF_CC1_MCC_CB_mkNT/T443_RW_5.tif: OK
+2026-12-21 20:27:02,519 [    INFO] [421/568] IF/IF_CC1_MCC_CB_mkNT/N633_LW_7.tif: OK
+2026-12-21 20:27:02,579 [    INFO] [422/568] IF/IF_CC1_MCC_CB_mkNT/T443_LW_6.tif: OK
+2026-12-21 20:27:02,640 [    INFO] [423/568] IF/IF_CC1_MCC_CB_mkNT/N633_LW_6.tif: OK
+2026-12-21 20:27:02,706 [    INFO] [424/568] IF/IF_CC1_MCC_CB_mkNT/T433_RW_5.tif: OK
+2026-12-21 20:27:02,769 [    INFO] [425/568] IF/IF_CC1_MCC_CB_mkNT/N623_RW_6.tif: OK
+2026-12-21 20:27:02,838 [    INFO] [426/568] IF/IF_CC1_MCC_CB_mkNT/T453_RW_5.tif: OK
+2026-12-21 20:27:02,909 [    INFO] [427/568] IF/IF_CC1_MCC_CB_mkNT/N613_RW_4.tif: OK
+2026-12-21 20:27:02,974 [    INFO] [428/568] IF/IF_CC1_MCC_CB_mkNT/T453_RW_3.tif: OK
+2026-12-21 20:27:03,037 [    INFO] [429/568] IF/IF_CC1_MCC_CB_mkNT/N623_LW_5.tif: OK
+2026-12-21 20:27:03,102 [    INFO] [430/568] IF/IF_CC1_MCC_CB_mkNT/T443_RW_3.tif: OK
+2026-12-21 20:27:03,165 [    INFO] [431/568] IF/IF_CC1_MCC_CB_mkNT/T443_RW_6.tif: OK
+2026-12-21 20:27:03,229 [    INFO] [432/568] IF/IF_CC1_MCC_CB_mkNT/T443_RW_2.tif: OK
+2026-12-21 20:27:03,292 [    INFO] [433/568] IF/IF_CC1_MCC_CB_mkNT/N603_LW_6.tif: OK
+2026-12-21 20:27:03,356 [    INFO] [434/568] IF/IF_CC1_MCC_CB_mkNT/N603_LW_1.tif: OK
+2026-12-21 20:27:03,419 [    INFO] [435/568] IF/IF_CC1_MCC_CB_mkNT/T443_LW_2.tif: OK
+2026-12-21 20:27:03,482 [    INFO] [436/568] IF/IF_CC1_MCC_CB_mkNT/T423_RW_5.tif: OK
+2026-12-21 20:27:03,546 [    INFO] [437/568] IF/IF_CC1_MCC_CB_mkNT/T443_LW_5.tif: OK
+2026-12-21 20:27:03,612 [    INFO] [438/568] IF/IF_CC1_MCC_CB_mkNT/T433_LW_2.tif: OK
+2026-12-21 20:27:03,678 [    INFO] [439/568] IF/IF_CC1_MCC_CB_mkNT/N603_LW_2.tif: OK
+2026-12-21 20:27:03,742 [    INFO] [440/568] IF/IF_CC1_MCC_CB_mkNT/T423_LW_6.tif: OK
+2026-12-21 20:27:03,805 [    INFO] [441/568] IF/IF_CC1_MCC_CB_mkNT/T423_LW_7.tif: OK
+2026-12-21 20:27:03,867 [    INFO] [442/568] IF/IF_CC1_MCC_CB_mkNT/N633_RW_1.tif: OK
+2026-12-21 20:27:03,930 [    INFO] [443/568] IF/IF_CC1_MCC_CB_mkNT/N603_RW_7.tif: OK
+2026-12-21 20:27:03,993 [    INFO] [444/568] IF/IF_CC1_MCC_CB_mkNT/N623_RW_1.tif: OK
+2026-12-21 20:27:04,056 [    INFO] [445/568] IF/IF_CC1_MCC_CB_mkNT/T433_LW_5.tif: OK
+2026-12-21 20:27:04,121 [    INFO] [446/568] IF/IF_CC1_MCC_CB_mkNT/N633_LW_2.tif: OK
+2026-12-21 20:27:04,183 [    INFO] [447/568] IF/IF_CC1_MCC_CB_mkNT/N623_LW_3.tif: OK
+2026-12-21 20:27:04,247 [    INFO] [448/568] IF/IF_CC1_MCC_CB_mkNT/N603_LW_3.tif: OK
+2026-12-21 20:27:04,315 [    INFO] [449/568] IF/IF_CC1_MCC_CB_mkNT/T453_LW_1.tif: OK
+2026-12-21 20:27:04,379 [    INFO] [450/568] IF/IF_CC1_MCC_CB_mkNT/N613_LW_4.tif: OK
+2026-12-21 20:27:04,441 [    INFO] [451/568] IF/IF_CC1_MCC_CB_mkNT/N633_RW_3.tif: OK
+2026-12-21 20:27:04,504 [    INFO] [452/568] IF/IF_CC1_MCC_CB_mkNT/T453_RW_7.tif: OK
+2026-12-21 20:27:04,567 [    INFO] [453/568] IF/IF_CC1_MCC_CB_mkNT/T423_RW_1.tif: OK
+2026-12-21 20:27:04,631 [    INFO] [454/568] IF/IF_CC1_MCC_CB_mkNT/N603_RW_2.tif: OK
+2026-12-21 20:27:04,695 [    INFO] [455/568] IF/IF_CC1_MCC_CB_mkNT/T433_LW_4.tif: OK
+2026-12-21 20:27:04,758 [    INFO] [456/568] IF/IF_CC1_MCC_CB_mkNT/T433_RW_1.tif: OK
+2026-12-21 20:27:04,820 [    INFO] [457/568] IF/IF_CC1_MCC_CB_mkNT/T433_LW_7.tif: OK
+2026-12-21 20:27:04,882 [    INFO] [458/568] IF/IF_CC1_MCC_CB_mkNT/N633_LW_1.tif: OK
+2026-12-21 20:27:04,946 [    INFO] [459/568] IF/IF_CC1_MCC_CB_mkNT/T453_LW_2.tif: OK
+2026-12-21 20:27:05,008 [    INFO] [460/568] IF/IF_CC1_MCC_CB_mkNT/N613_RW_2.tif: OK
+2026-12-21 20:27:05,071 [    INFO] [461/568] IF/IF_CC1_MCC_CB_mkNT/N633_LW_5.tif: OK
+2026-12-21 20:27:05,131 [    INFO] [462/568] IF/IF_CC1_MCC_CB_mkNT/T453_LW_6.tif: OK
+2026-12-21 20:27:05,195 [    INFO] [463/568] IF/IF_CC1_MCC_CB_mkNT/T453_LW_5.tif: OK
+2026-12-21 20:27:05,261 [    INFO] [464/568] IF/IF_CC1_MCC_CB_mkNT/T453_RW_2.tif: OK
+2026-12-21 20:27:05,323 [    INFO] [465/568] IF/IF_CC1_MCC_CB_mkNT/T423_RW_6.tif: OK
+2026-12-21 20:27:05,387 [    INFO] [466/568] IF/IF_CC1_MCC_CB_mkNT/T423_RW_4.tif: OK
+2026-12-21 20:27:05,447 [    INFO] [467/568] IF/IF_CC1_MCC_CB_mkNT/N613_RW_1.tif: OK
+2026-12-21 20:27:05,509 [    INFO] [468/568] IF/IF_CC1_MCC_CB_mkNT/N613_LW_2.tif: OK
+2026-12-21 20:27:05,573 [    INFO] [469/568] IF/IF_CC1_MCC_CB_mkNT/N633_RW_5.tif: OK
+2026-12-21 20:27:05,637 [    INFO] [470/568] IF/IF_CC1_MCC_CB_mkNT/N623_RW_7.tif: OK
+2026-12-21 20:27:05,700 [    INFO] [471/568] IF/IF_CC1_MCC_CB_mkNT/N633_RW_6.tif: OK
+2026-12-21 20:27:05,762 [    INFO] [472/568] IF/IF_CC1_MCC_CB_mkNT/N603_LW_4.tif: OK
+2026-12-21 20:27:05,824 [    INFO] [473/568] IF/IF_CC1_MCC_CB_mkNT/T443_LW_1.tif: OK
+2026-12-21 20:27:05,885 [    INFO] [474/568] IF/IF_CC1_MCC_CB_mkNT/N623_LW_4.tif: OK
+2026-12-21 20:27:05,950 [    INFO] [475/568] IF/IF_CC1_MCC_CB_mkNT/N623_RW_2.tif: OK
+2026-12-21 20:27:06,014 [    INFO] [476/568] IF/IF_CC1_MCC_CB_mkNT/N613_RW_7.tif: OK
+2026-12-21 20:27:06,076 [    INFO] [477/568] IF/IF_CC1_MCC_CB_mkNT/T443_LW_4.tif: OK
+2026-12-21 20:27:06,140 [    INFO] [478/568] IF/IF_CC1_MCC_CB_mkNT/N623_RW_5.tif: OK
+2026-12-21 20:27:06,207 [    INFO] [479/568] IF/IF_CC1_MCC_CB_mkNT/N623_RW_4.tif: OK
+2026-12-21 20:27:06,271 [    INFO] [480/568] IF/IF_CC1_MCC_CB_mkNT/N603_LW_7.tif: OK
+2026-12-21 20:27:06,332 [    INFO] [481/568] IF/IF_CC1_MCC_CB_mkNT/N613_RW_6.tif: OK
+2026-12-21 20:27:06,395 [    INFO] [482/568] IF/IF_CC1_MCC_CB_mkNT/T423_LW_2.tif: OK
+2026-12-21 20:27:06,458 [    INFO] [483/568] IF/IF_CC1_MCC_CB_mkNT/N623_LW_2.tif: OK
+2026-12-21 20:27:06,523 [    INFO] [484/568] IF/IF_CC1_MCC_CB_mkNT/N633_LW_3.tif: OK
+2026-12-21 20:27:06,587 [    INFO] [485/568] IF/IF_CC1_MCC_CB_mkNT/T443_RW_7.tif: OK
+2026-12-21 20:27:06,649 [    INFO] [486/568] IF/IF_CC1_MCC_CB_mkNT/T453_LW_4.tif: OK
+2026-12-21 20:27:06,715 [    INFO] [487/568] IF/IF_CC1_MCC_CB_mkNT/N613_LW_3.tif: OK
+2026-12-21 20:27:06,777 [    INFO] [488/568] IF/IF_CC1_MCC_CB_mkNT/T453_RW_4.tif: OK
+2026-12-21 20:27:06,844 [    INFO] [489/568] IF/IF_CC1_MCC_CB_mkD/D284-LW-3.tif: OK
+2026-12-21 20:27:06,906 [    INFO] [490/568] IF/IF_CC1_MCC_CB_mkD/D314-LW-2.tif: OK
+2026-12-21 20:27:06,969 [    INFO] [491/568] IF/IF_CC1_MCC_CB_mkD/D304-RW-2.tif: OK
+2026-12-21 20:27:07,034 [    INFO] [492/568] IF/IF_CC1_MCC_CB_mkD/D294-RW-2.tif: OK
+2026-12-21 20:27:07,096 [    INFO] [493/568] IF/IF_CC1_MCC_CB_mkD/D304-LW-2.tif: OK
+2026-12-21 20:27:07,167 [    INFO] [494/568] IF/IF_CC1_MCC_CB_mkD/D314-LW-6.tif: OK
+2026-12-21 20:27:07,239 [    INFO] [495/568] IF/IF_CC1_MCC_CB_mkD/D284-RW-3.tif: OK
+2026-12-21 20:27:07,318 [    INFO] [496/568] IF/IF_CC1_MCC_CB_mkD/D294-LW-3.tif: OK
+2026-12-21 20:27:07,382 [    INFO] [497/568] IF/IF_CC1_MCC_CB_mkD/D314-RW-7.tif: OK
+2026-12-21 20:27:07,443 [    INFO] [498/568] IF/IF_CC1_MCC_CB_mkD/D314-LW-4.tif: OK
+2026-12-21 20:27:07,507 [    INFO] [499/568] IF/IF_CC1_MCC_CB_mkD/D284-LW-6.tif: OK
+2026-12-21 20:27:07,572 [    INFO] [500/568] IF/IF_CC1_MCC_CB_mkD/D284-RW-2.tif: OK
+2026-12-21 20:27:07,633 [    INFO] [501/568] IF/IF_CC1_MCC_CB_mkD/D314-LW-3.tif: OK
+2026-12-21 20:27:07,694 [    INFO] [502/568] IF/IF_CC1_MCC_CB_mkD/D314-RW-2.tif: OK
+2026-12-21 20:27:07,758 [    INFO] [503/568] IF/IF_CC1_MCC_CB_mkD/D304-RW-4.tif: OK
+2026-12-21 20:27:07,820 [    INFO] [504/568] IF/IF_CC1_MCC_CB_mkD/D284-LW-5.tif: OK
+2026-12-21 20:27:07,883 [    INFO] [505/568] IF/IF_CC1_MCC_CB_mkD/D284-RW-6.tif: OK
+2026-12-21 20:27:07,948 [    INFO] [506/568] IF/IF_CC1_MCC_CB_mkD/D294-RW-5.tif: OK
+2026-12-21 20:27:08,016 [    INFO] [507/568] IF/IF_CC1_MCC_CB_mkD/D314-RW-3.tif: OK
+2026-12-21 20:27:08,076 [    INFO] [508/568] IF/IF_CC1_MCC_CB_mkD/D294-RW-3.tif: OK
+2026-12-21 20:27:08,140 [    INFO] [509/568] IF/IF_CC1_MCC_CB_mkD/D304-LW-7.tif: OK
+2026-12-21 20:27:08,206 [    INFO] [510/568] IF/IF_CC1_MCC_CB_mkD/D304-LW-4.tif: OK
+2026-12-21 20:27:08,270 [    INFO] [511/568] IF/IF_CC1_MCC_CB_mkD/D284-RW-4.tif: OK
+2026-12-21 20:27:08,334 [    INFO] [512/568] IF/IF_CC1_MCC_CB_mkD/D314-RW-6.tif: OK
+2026-12-21 20:27:08,395 [    INFO] [513/568] IF/IF_CC1_MCC_CB_mkD/D284-RW-5.tif: OK
+2026-12-21 20:27:08,458 [    INFO] [514/568] IF/IF_CC1_MCC_CB_mkD/D294-LW-6.tif: OK
+2026-12-21 20:27:08,522 [    INFO] [515/568] IF/IF_CC1_MCC_CB_mkD/D314-LW-1.tif: OK
+2026-12-21 20:27:08,582 [    INFO] [516/568] IF/IF_CC1_MCC_CB_mkD/D304-RW-7.tif: OK
+2026-12-21 20:27:08,648 [    INFO] [517/568] IF/IF_CC1_MCC_CB_mkD/D304-RW-5.tif: OK
+2026-12-21 20:27:08,715 [    INFO] [518/568] IF/IF_CC1_MCC_CB_mkD/D284-LW-2.tif: OK
+2026-12-21 20:27:08,780 [    INFO] [519/568] IF/IF_CC1_MCC_CB_mkD/D314-LW-5.tif: OK
+2026-12-21 20:27:08,847 [    INFO] [520/568] IF/IF_CC1_MCC_CB_mkD/D284-RW-1.tif: OK
+2026-12-21 20:27:08,912 [    INFO] [521/568] IF/IF_CC1_MCC_CB_mkD/D314-LW-7.tif: OK
+2026-12-21 20:27:08,976 [    INFO] [522/568] IF/IF_CC1_MCC_CB_mkD/D294-RW-7.tif: OK
+2026-12-21 20:27:09,040 [    INFO] [523/568] IF/IF_CC1_MCC_CB_mkD/D314-RW-5.tif: OK
+2026-12-21 20:27:09,102 [    INFO] [524/568] IF/IF_CC1_MCC_CB_mkD/D294-LW-5.tif: OK
+2026-12-21 20:27:09,165 [    INFO] [525/568] IF/IF_CC1_MCC_CB_mkD/D314-RW-4.tif: OK
+2026-12-21 20:27:09,226 [    INFO] [526/568] IF/IF_CC1_MCC_CB_mkD/D304-RW-3.tif: OK
+2026-12-21 20:27:09,287 [    INFO] [527/568] IF/IF_CC1_MCC_CB_mkD/D284-LW-7.tif: OK
+2026-12-21 20:27:09,348 [    INFO] [528/568] IF/IF_CC1_MCC_CB_mkD/D314-RW-1.tif: OK
+2026-12-21 20:27:09,410 [    INFO] [529/568] IF/IF_CC1_MCC_CB_mkD/D304-LW-5.tif: OK
+2026-12-21 20:27:09,471 [    INFO] [530/568] IF/IF_CC1_MCC_CB_mkD/D304-LW-6.tif: OK
+2026-12-21 20:27:09,534 [    INFO] [531/568] IF/IF_CC1_MCC_CB_mkD/D294-LW-1.tif: OK
+2026-12-21 20:27:09,600 [    INFO] [532/568] IF/IF_CC1_MCC_CB_mkD/D284-LW-4.tif: OK
+2026-12-21 20:27:09,663 [    INFO] [533/568] IF/IF_CC1_MCC_CB_mkD/D284-RW-7.tif: OK
+2026-12-21 20:27:09,724 [    INFO] [534/568] IF/IF_CC1_MCC_CB_mkD/D294-LW-4.tif: OK
+2026-12-21 20:27:09,786 [    INFO] [535/568] IF/IF_CC1_MCC_CB_mkD/D294-LW-7.tif: OK
+2026-12-21 20:27:09,848 [    INFO] [536/568] IF/IF_CC1_MCC_CB_mkD/D294-RW-4.tif: OK
+2026-12-21 20:27:09,910 [    INFO] [537/568] IF/IF_CC1_MCC_CB_mkD/D284-LW-1.tif: OK
+2026-12-21 20:27:09,973 [    INFO] [538/568] IF/IF_CC1_MCC_CB_mkD/D294-RW-1.tif: OK
+2026-12-21 20:27:10,035 [    INFO] [539/568] IF/IF_CC1_MCC_CB_mkD/D304-RW-6.tif: OK
+2026-12-21 20:27:10,095 [    INFO] [540/568] IF/IF_CC1_MCC_CB_mkD/D304-LW-3.tif: OK
+2026-12-21 20:27:10,159 [    INFO] [541/568] IF/IF_CC1_MCC_CB_mkD/D304-RW-1.tif: OK
+2026-12-21 20:27:10,224 [    INFO] [542/568] IF/IF_CC1_MCC_CB_mkD/D304-LW-1.tif: OK
+2026-12-21 20:27:10,288 [    INFO] [543/568] IF/IF_CC1_MCC_CB_mkD/D294-RW-6.tif: OK
+2026-12-21 20:27:10,356 [    INFO] [544/568] IF/IF_CC1_MCC_CB_mkD/D294-LW-2.tif: OK
+2026-12-21 20:27:10,423 [    INFO] [545/568] MRI/FC/data_FC_mkD_postope.nii.gz: 1 issue
+2026-12-21 20:27:10,492 [    INFO] [546/568] MRI/FC/data_FC_mkH_post.nii.gz: 1 issue
+2026-12-21 20:27:10,555 [    INFO] [547/568] MRI/FC/data_FC_mkW_pre.nii.gz: 1 issue
+2026-12-21 20:27:10,619 [    INFO] [548/568] MRI/FC/data_FC_mkT_preDBS.nii.gz: 1 issue
+2026-12-21 20:27:10,683 [    INFO] [549/568] MRI/FC/data_FC_mkN_postDBS.nii.gz: 1 issue
+2026-12-21 20:27:10,746 [    INFO] [550/568] MRI/FC/data_FC_mkT_postDBS.nii.gz: 1 issue
+2026-12-21 20:27:10,812 [    INFO] [551/568] MRI/FC/data_FC_mkW_post.nii.gz: 1 issue
+2026-12-21 20:27:10,878 [    INFO] [552/568] MRI/FC/data_FC_mkD_preope.nii.gz: 1 issue
+2026-12-21 20:27:10,941 [    INFO] [553/568] MRI/FC/data_FC_mkH_pre.nii.gz: 1 issue
+2026-12-21 20:27:11,006 [    INFO] [554/568] MRI/FC/data_FC_mkB_post.nii.gz: 1 issue
+2026-12-21 20:27:11,069 [    INFO] [555/568] MRI/FC/data_FC_mkN_preDBS.nii.gz: 1 issue
+2026-12-21 20:27:11,136 [    INFO] [556/568] MRI/FC/data_FC_mkB_pre.nii.gz: 1 issue
+2026-12-21 20:27:11,200 [    INFO] [557/568] MRI/FA/T1_RPI_mkT_postDBS.nii.gz: 1 issue
+2026-12-21 20:27:11,262 [    INFO] [558/568] MRI/FA/data_FA_mkD_preDBS.nii.gz: 1 issue
+2026-12-21 20:27:11,325 [    INFO] [559/568] MRI/FA/T1_RPI_mkD_postDBS.nii.gz: 1 issue
+2026-12-21 20:27:11,387 [    INFO] [560/568] MRI/FA/T1_RPI_mkT_preDBS.nii.gz: 1 issue
+2026-12-21 20:27:11,449 [    INFO] [561/568] MRI/FA/T1_RPI_mkD_preDBS.nii.gz: 1 issue
+2026-12-21 20:27:11,510 [    INFO] [562/568] MRI/FA/T1_RPI_mkN_preDBS.nii.gz: 1 issue
+2026-12-21 20:27:11,572 [    INFO] [563/568] MRI/FA/data_FA_mkN_postDBS.nii.gz: 1 issue
+2026-12-21 20:27:11,634 [    INFO] [564/568] MRI/FA/T1_RPI_mkN_postDBS.nii.gz: 1 issue
+2026-12-21 20:27:11,698 [    INFO] [565/568] MRI/FA/data_FA_mkT_preDBS.nii.gz: 1 issue
+2026-12-21 20:27:11,762 [    INFO] [566/568] MRI/FA/data_FA_mkN_preDBS.nii.gz: 1 issue
+2026-12-21 20:27:11,824 [    INFO] [567/568] MRI/FA/data_FA_mkD_postDBS.nii.gz: 1 issue
+2026-12-21 20:27:11,894 [    INFO] [568/568] MRI/FA/data_FA_mkT_postDBS.nii.gz: 1 issue
+2026-12-21 20:27:11,911 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 797
+By severity:
+  ERROR: 219
+  HINT: 10
+  INFO: 568
+By validator:
+  dandi: 569
+  bids-validator-deno: 228
+By standard:
+  DANDI-LAYOUT: 569
+  BIDS: 228
+2026-12-21 20:27:11,912 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.21-20.26.32Z-4298.log
+dandi validate exited with 1
+=== Summarizing results ===
+2026-12-21 20:27:12,616 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.21-20.27.12Z-28434.log
+=== Writing results ===
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
+run(ok): /home/runner/work/001785/001785/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3 (dataset) [apptainer exec --cleanenv code/envs/dand...]
+add(ok): derivatives/validation.jsonl (file)
+add(ok): derivatives/validation.jsonl.gz (file)
+add(ok): derivatives/validation_summary.txt (file)
+add(ok): sourcedata/001785/dandiset.yaml (file)
+save(ok): . (dataset)
+action summary:
+  add (ok: 4)
+  get (notneeded: 5)
+  run (ok: 1)
+  save (ok: 1)
+2026-12-21T20:27:18+0000 [INFO    ] con-duct: Summary:
+Exit Code: 0
+Command: datalad containers-run --container-name dandi-validation --explicit --message pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.3: dandi validate (streaming) of Dandiset 001785 (draft) --input ./code/run.sh --input ./code/run_steps.py --input ./code/pipeline-dandi+validate_desc-default_parameters.json --input ./sourcedata/assets.jsonld --output ./sourcedata/001785 --output ./derivatives bash './code/run.sh' '.' '001785' './code/pipeline-dandi+validate_desc-default_parameters.json' 'https://dandiarchive.s3.amazonaws.com/dandisets/001785/draft/dandiset.yaml?versionId=ZE.SwtBiEb.eGt4CF3I.sBXMSrd7A_by'
+Log files location: ./logs/duct_
+Wall Clock Time: 51.489 sec
+Memory Peak Usage (RSS): 648.7 MB
+Memory Average Usage (RSS): 295.0 MB
+Virtual Memory Peak Usage (VSZ): 1.1 TB
+Virtual Memory Average Usage (VSZ): 218.9 GB
+Memory Peak Percentage: 3.60%
+Memory Average Percentage: 1.45%
+CPU Peak Usage: 418.30%
+Average CPU Usage: 48.73%
+
